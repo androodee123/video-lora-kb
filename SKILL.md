@@ -19,9 +19,9 @@ Names below use catalog slugs. Family tables: `families/*`. **To match a draft p
 ---
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-11-23)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-11-30)
 
-On Graydient **402** · to add to Graydient **16** · available **418** · ingest candidates **4437** (H3 280, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
+On Graydient **402** · to add to Graydient **16** · available **418** · ingest candidates **4497** (H3 280, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
 
 **Recently became available on Graydient (newest first, max 20):**
 
@@ -48,16 +48,16 @@ On Graydient **402** · to add to Graydient **16** · available **418** · inges
 
 **Newest ingest candidates found by the weekly update (proposals only, nothing auto-downloads; max 10):**
 
-- 2026-11-23 `hip-grinding-h3` (H3) — her hips grinding — https://civitai.com/models/3060078?modelVersionId=3482336
-- 2026-11-23 `warped-female-body-parts-for-minimax-h3` (H3) — sloped_breasts, perfect_breasts, pointy_breasts, puffy_nipples — https://civitai.com/models/3059754?modelVersionId=3481878
-- 2026-11-23 `kiss-tongue-roll-minimax-h3-i2v-lora` (H3) — kiss_tongue_roll — https://civitai.com/models/3061831?modelVersionId=3484854
-- 2026-11-23 `ranma-classic-movie-style` (H3) — trigger not stated — https://civitai.com/models/3057760?modelVersionId=3478938
-- 2026-11-23 `ass-ripple-v1-minimax-h3-i2v-lora` (H3) — ass_ripple — https://civitai.com/models/3061838?modelVersionId=3484855
-- 2026-11-23 `teruaki-murakami-anime-style-lora-kangoku-senkan-ova-version-t2v-h3` (H3) — Murakami Anime Style, Kangoku Senkan Style — https://civitai.com/models/3059063?modelVersionId=3480833
-- 2026-11-23 `darcey-von-vergin` (H3) — trigger not stated — https://civitai.com/models/3043874?modelVersionId=3475792
-- 2026-11-23 `prone-bone-split-h3-101` (H3) — trigger not stated — https://civitai.com/models/3060169?modelVersionId=3482493
-- 2026-11-23 `borderlands-style-minimax-moss-krea2-sd` (H3) — BorderlandsStyle_TeraWatt, cel-shaded comic style — https://civitai.com/models/3057738?modelVersionId=3480313
-- 2026-11-23 `minetsvelte` (H3) — trigger not stated — https://civitai.com/models/3060547?modelVersionId=3483028
+- 2026-11-30 `tonerico-hitoner` (H3) — tonerico, hitoner,, 1girl, solo, furry, furry female, cat girl, animal ears, cat ears, animal nose, tail, cat tail, glasses, round eyewear, whiskers, animal ear fluff, folded ponytail, blonde hair, yellow eyes, white fur,, long sleeves, pantyhose, black jacket, high heels, suit, pencil skirt, — https://civitai.com/models/2564692?modelVersionId=3488592
+- 2026-11-30 `clean-pov-blowjob-minimax-h3` (H3) — oralsint — https://civitai.com/models/3059955?modelVersionId=3482145
+- 2026-11-30 `blowjob-face-moss-minimax` (H3) — tugging lips blowjob, her cheeks hollow and her lips tug as she slowly move her head up and down, taking his cock in her mouth — https://civitai.com/models/3065575?modelVersionId=3492102
+- 2026-11-30 `tied-spread-eagle-dildo-machine-magic-wand` (H3) — tied spread-eagle pose, using a dildo sex machine while experiencing Hitachi Magic Wand vibrator stimulation — https://civitai.com/models/3063580?modelVersionId=3487472
+- 2026-11-30 `lithe-waist-slider` (H3) — trigger not stated — https://civitai.com/models/3029087?modelVersionId=3487635
+- 2026-11-30 `licking-sucking-balls-h3-101` (H3) — Ba11s — https://civitai.com/models/3062984?modelVersionId=3486779
+- 2026-11-30 `h3anatomie` (H3) — h3anatomie — https://civitai.com/models/3063846?modelVersionId=3487821
+- 2026-11-30 `lara-belwyn` (H3) — trigger not stated — https://civitai.com/models/2945407?modelVersionId=3486201
+- 2026-11-30 `ahegao` (Wan) — she looks up as she crosses her eyes and sticks out her tongue, ahegao — https://civitai.com/models/3066343?modelVersionId=3491336
+- 2026-11-30 `dexter-s-laboratory-art-style` (H3) — Dexter — https://civitai.com/models/3065339?modelVersionId=3489970
 
 Recipes below are curated; newly available LoRAs appear in the family pages (`families/`) and here until a recipe is updated.
 <!-- AUTO-UPDATE:END -->
