@@ -5,7 +5,7 @@ Tables list **available** Graydient LoRAs only (already on Graydient, or still t
 - [Motion](motion.md) — 15 accessible
 - [Camera](camera.md) — 12 accessible
 - [Audio / voice](audio.md) — 3 accessible
-- [Style](style.md) — 49 accessible
+- [Style](style.md) — 50 accessible
 - [Enhancement / quality / speed](enhancement.md) — 154 accessible
 - [Identity / character](identity.md) — 27 accessible
 - [Effects / VFX](effects.md) — 9 accessible

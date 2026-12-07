@@ -1,6 +1,16 @@
 {
  "available": [
   {
+   "date": "2026-12-07",
+   "event": "available",
+   "family": "H3",
+   "slug": "graycolor-3d-animation-mmh3",
+   "triggers": [
+    "gc_3d_anime, high-end semi-realistic 3D anime CGI, exaggerated anatomical proportions, glossy realistic skin, detailed PBR materials, polished metallic surfaces, dramatic hard sunlight, sharp specular highlights, cinematic 3D game rendering."
+   ],
+   "url": "https://civitai.com/models/3074491?modelVersionId=3503268"
+  },
+  {
    "date": "2026-11-23",
    "event": "available",
    "family": "H3",
@@ -310,6 +320,150 @@
   }
  ],
  "candidates": [
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "missionary-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "missionary_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3071886?modelVersionId=3499342"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "cowgirl-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "cowgirl_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3071884?modelVersionId=3499340"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "cock-kissing-anima-minimax-h3",
+   "triggers": [
+    "give kisses to the penis with soft smacking sound"
+   ],
+   "url": "https://civitai.com/models/2703348?modelVersionId=3506081"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "cumshot-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "cumshot_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3071889?modelVersionId=3499346"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "rub-it-baby-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "rubbing_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3071890?modelVersionId=3499347"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "cum-inside-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "cum_inside_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3071933?modelVersionId=3499450"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "cxy-pov-kiss-h3",
+   "triggers": [
+    "pov kiss"
+   ],
+   "url": "https://civitai.com/models/3074570?modelVersionId=3503383"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "h3-reverse-footjob",
+   "triggers": [
+    "footjob. The woman's feet are upside down. The woman begins performing a footjob on the man. The woman brings her feet together on either side of the man's penis. her toes splay as the tips of her toes press against the sides of the viewer's penis. She moves her feet up and down."
+   ],
+   "url": "https://civitai.com/models/3072895?modelVersionId=3500835"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "blowjob-v1-minimax-h3-i2v-lora-renderoverse-edition",
+   "triggers": [
+    "blowjob_renderoverse"
+   ],
+   "url": "https://civitai.com/models/3070063?modelVersionId=3496640"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "minimax-h3-movement-speed-slider",
+   "triggers": [],
+   "url": "https://civitai.com/models/3069540?modelVersionId=3495841"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "minimaxh3-licking-testicles",
+   "triggers": [],
+   "url": "https://civitai.com/models/3074358?modelVersionId=3503061"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "lineless-chibi-pastel-style",
+   "triggers": [
+    "lineless chibi pastel style"
+   ],
+   "url": "https://civitai.com/models/3063655?modelVersionId=3500168"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "persona-5-shigenori-soejima-art-style-krea-2",
+   "triggers": [],
+   "url": "https://civitai.com/models/2812269?modelVersionId=3505591"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "H3",
+   "slug": "hazel-ashgrove",
+   "triggers": [
+    "hazelashgrove"
+   ],
+   "url": "https://civitai.com/models/2687244?modelVersionId=3500461"
+  },
+  {
+   "date": "2026-12-07",
+   "event": "candidate",
+   "family": "LTX2",
+   "slug": "reese-fictional-character",
+   "triggers": [
+    "reese-notarealperson"
+   ],
+   "url": "https://civitai.com/models/3072704?modelVersionId=3500572"
+  },
   {
    "date": "2026-11-30",
    "event": "candidate",
@@ -727,142 +881,6 @@
     "LowPolyStyle_TeraWatt"
    ],
    "url": "https://civitai.com/models/3054727?modelVersionId=3475587"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "sweet-butter-cookie-style",
-   "triggers": [
-    "Redraw <Picture 1> as a @sweetbuttercookie style illustration. Keep the same characters, pose, composition, framing and background from <Picture 1>."
-   ],
-   "url": "https://civitai.com/models/3035952?modelVersionId=3471135"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "vulva-masturbation-fingering-close-up",
-   "triggers": [],
-   "url": "https://civitai.com/models/3051965?modelVersionId=3470859"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "breast-size-slider-minimax-h3-image",
-   "triggers": [],
-   "url": "https://civitai.com/models/3052536?modelVersionId=3471708"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "natural-breasts-minimax-h3-image",
-   "triggers": [],
-   "url": "https://civitai.com/models/3052751?modelVersionId=3471964"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "minimax-h3-image-real-pussy",
-   "triggers": [],
-   "url": "https://civitai.com/models/3054468?modelVersionId=3474256"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "detailed-penis-h3",
-   "triggers": [],
-   "url": "https://civitai.com/models/3054540?modelVersionId=3474357"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "2d-oral-sex",
-   "triggers": [],
-   "url": "https://civitai.com/models/3053642?modelVersionId=3473145"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "pixelart-minimax-moss-krea2-sd",
-   "triggers": [
-    "PixelArt_TeraWatt"
-   ],
-   "url": "https://civitai.com/models/3050907?modelVersionId=3471773"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "maggie-thompson",
-   "triggers": [
-    "maggielora"
-   ],
-   "url": "https://civitai.com/models/3050512?modelVersionId=3470484"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "ordinaryjoe",
-   "triggers": [],
-   "url": "https://civitai.com/models/2483401?modelVersionId=3471228"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "nyarlith",
-   "triggers": [
-    "nyarlithlora"
-   ],
-   "url": "https://civitai.com/models/2912301?modelVersionId=3473459"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "coloredpencil-minimax-moss-krea2-sd",
-   "triggers": [
-    "ColoredPencil_TeraWatt"
-   ],
-   "url": "https://civitai.com/models/3053730?modelVersionId=3474232"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "buxom-wench-collection",
-   "triggers": [
-    "yuriana"
-   ],
-   "url": "https://civitai.com/models/3051529?modelVersionId=3470374"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "tanja-female-draenei-for-minimax-h3-character-lora-with-body-and-voice",
-   "triggers": [
-    "Tanja"
-   ],
-   "url": "https://civitai.com/models/3052013?modelVersionId=3470912"
-  },
-  {
-   "date": "2026-11-16",
-   "event": "candidate",
-   "family": "H3",
-   "slug": "hairy-armpit-h3-101",
-   "triggers": [
-    "h4iry"
-   ],
-   "url": "https://civitai.com/models/3051450?modelVersionId=3470201"
   }
  ]
 }

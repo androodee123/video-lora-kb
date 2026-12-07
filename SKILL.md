@@ -19,12 +19,13 @@ Names below use catalog slugs. Family tables: `families/*`. **To match a draft p
 ---
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-11-30)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-12-07)
 
-On Graydient **402** · to add to Graydient **16** · available **418** · ingest candidates **4497** (H3 280, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
+On Graydient **403** · to add to Graydient **16** · available **419** · ingest candidates **4559** (H3 281, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
 
 **Recently became available on Graydient (newest first, max 20):**
 
+- 2026-12-07 `graycolor-3d-animation-mmh3` (H3) — gc_3d_anime, high-end semi-realistic 3D anime CGI, exaggerated anatomical proportions, glossy realistic skin, detailed PBR materials, polished metallic surfaces, dramatic hard sunlight, sharp specular highlights, cinematic 3D game rendering. — https://civitai.com/models/3074491?modelVersionId=3503268
 - 2026-11-23 `whiskface-black-minimax-h3-fl2va-preliminary` (H3) — whiskface-black — https://civitai.com/models/3055926?modelVersionId=3476214
 - 2026-11-23 `whiskface-minimax-h3-fl2v-preliminary` (H3) — whiskface — https://civitai.com/models/3055897?modelVersionId=3476179
 - 2026-11-23 `tit-fuck-101-h3` (H3) — trigger not stated — https://civitai.com/models/3034804?modelVersionId=3448229
@@ -44,20 +45,19 @@ On Graydient **402** · to add to Graydient **16** · available **418** · inges
 - 2026-11-18 `extreme-pov-deep-throat-wan2-2-i2v-14b-2-starting-point-for-irrumatio` (Wan) — She happily brings her face close to the man's penis. She sniffs his penis. The man's hands forcefully grab her head. She is forced to perform irrumatio. She swallows his penis very deeply. — https://civitai.com/models/2474906?modelVersionId=2782577
 - 2026-11-18 `extreme-insertion-pov-sex-wan2-2-i2v-14b-insert-2-stomach-bulge` (Wan) — POV Sex Video The man effortlessly lifts her up and inserts his penis in one swift motion. As his enormous penis enters her vagina, it swells up into a rod-like shape, reaching the base of her ribs. She arches her back, shakes her head violently, sticks out her tongue, and convulses violently. — https://civitai.com/models/2523849?modelVersionId=2836618
 - 2026-11-18 `close-up-pussy-and-anus-pov-hands-spreading-it-wide-open-wan2-2-i2v-14b-buukake` (Wan) — A white slime-like substance splashes over her. The camera zooms in on her pussy. The camera's POV hands spread her pussy and asshole wide open. Her pussy is stretched very wide. Her asshole is stretched very wide too. We get a detailed look inside her pussy and asshole. — https://civitai.com/models/2426014?modelVersionId=2727687
-- 2026-11-18 `iwara-hentai-mmd-dance-wan2-2-i2v-14b-how-it-s-done` (Wan) — She is swaying her hips rhythmically from side to side., She is swaying her hips rhythmically back and forth., Intense dance motion Front angle. Shaking her hips from side to side Her arms are on her hips., Intense dance moves. Dancing with arms raised to show armpits. Shaking hips from side to side. — https://civitai.com/models/2460257?modelVersionId=2766292
 
 **Newest ingest candidates found by the weekly update (proposals only, nothing auto-downloads; max 10):**
 
-- 2026-11-30 `tonerico-hitoner` (H3) — tonerico, hitoner,, 1girl, solo, furry, furry female, cat girl, animal ears, cat ears, animal nose, tail, cat tail, glasses, round eyewear, whiskers, animal ear fluff, folded ponytail, blonde hair, yellow eyes, white fur,, long sleeves, pantyhose, black jacket, high heels, suit, pencil skirt, — https://civitai.com/models/2564692?modelVersionId=3488592
-- 2026-11-30 `clean-pov-blowjob-minimax-h3` (H3) — oralsint — https://civitai.com/models/3059955?modelVersionId=3482145
-- 2026-11-30 `blowjob-face-moss-minimax` (H3) — tugging lips blowjob, her cheeks hollow and her lips tug as she slowly move her head up and down, taking his cock in her mouth — https://civitai.com/models/3065575?modelVersionId=3492102
-- 2026-11-30 `tied-spread-eagle-dildo-machine-magic-wand` (H3) — tied spread-eagle pose, using a dildo sex machine while experiencing Hitachi Magic Wand vibrator stimulation — https://civitai.com/models/3063580?modelVersionId=3487472
-- 2026-11-30 `lithe-waist-slider` (H3) — trigger not stated — https://civitai.com/models/3029087?modelVersionId=3487635
-- 2026-11-30 `licking-sucking-balls-h3-101` (H3) — Ba11s — https://civitai.com/models/3062984?modelVersionId=3486779
-- 2026-11-30 `h3anatomie` (H3) — h3anatomie — https://civitai.com/models/3063846?modelVersionId=3487821
-- 2026-11-30 `lara-belwyn` (H3) — trigger not stated — https://civitai.com/models/2945407?modelVersionId=3486201
-- 2026-11-30 `ahegao` (Wan) — she looks up as she crosses her eyes and sticks out her tongue, ahegao — https://civitai.com/models/3066343?modelVersionId=3491336
-- 2026-11-30 `dexter-s-laboratory-art-style` (H3) — Dexter — https://civitai.com/models/3065339?modelVersionId=3489970
+- 2026-12-07 `missionary-minimax-h3-i2v-lora-renderoverse-edition` (H3) — missionary_renderoverse — https://civitai.com/models/3071886?modelVersionId=3499342
+- 2026-12-07 `cowgirl-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cowgirl_renderoverse — https://civitai.com/models/3071884?modelVersionId=3499340
+- 2026-12-07 `cock-kissing-anima-minimax-h3` (H3) — give kisses to the penis with soft smacking sound — https://civitai.com/models/2703348?modelVersionId=3506081
+- 2026-12-07 `cumshot-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cumshot_renderoverse — https://civitai.com/models/3071889?modelVersionId=3499346
+- 2026-12-07 `rub-it-baby-minimax-h3-i2v-lora-renderoverse-edition` (H3) — rubbing_renderoverse — https://civitai.com/models/3071890?modelVersionId=3499347
+- 2026-12-07 `cum-inside-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cum_inside_renderoverse — https://civitai.com/models/3071933?modelVersionId=3499450
+- 2026-12-07 `cxy-pov-kiss-h3` (H3) — pov kiss — https://civitai.com/models/3074570?modelVersionId=3503383
+- 2026-12-07 `h3-reverse-footjob` (H3) — footjob. The woman's feet are upside down. The woman begins performing a footjob on the man. The woman brings her feet together on either side of the man's penis. her toes splay as the tips of her toes press against the sides of the viewer's penis. She moves her feet up and down. — https://civitai.com/models/3072895?modelVersionId=3500835
+- 2026-12-07 `blowjob-v1-minimax-h3-i2v-lora-renderoverse-edition` (H3) — blowjob_renderoverse — https://civitai.com/models/3070063?modelVersionId=3496640
+- 2026-12-07 `minimax-h3-movement-speed-slider` (H3) — trigger not stated — https://civitai.com/models/3069540?modelVersionId=3495841
 
 Recipes below are curated; newly available LoRAs appear in the family pages (`families/`) and here until a recipe is updated.
 <!-- AUTO-UPDATE:END -->

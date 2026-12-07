@@ -2,6 +2,13 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-07
+
+Counts: on Graydient 403 · to add 16 · candidates 4559. Moved candidate→available 0, added 1, became on Graydient 0, removed 0, new candidates 62.
+
+Newly added to the available set:
+- `graycolor-3d-animation-mmh3` (H3) — gc_3d_anime, high-end semi-realistic 3D anime CGI, exaggerated anatomical proportions, glossy realistic skin, detailed PBR materials, polished metallic surfaces, dramatic hard sunlight, sharp specular highlights, cinematic 3D game rendering. — https://civitai.com/models/3074491?modelVersionId=3503268
+
 ## 2026-11-30
 
 Counts: on Graydient 402 · to add 16 · candidates 4497. Moved candidate→available 0, added 0, became on Graydient 0, removed 0, new candidates 60.

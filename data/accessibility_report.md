@@ -1,19 +1,19 @@
 # Accessibility report
 
-Generated 30 Nov 2026, 08:16 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/private` (22269 combined paths, 21203 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10532 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
+Generated 7 Dec 2026, 08:09 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/private` (22291 combined paths, 21225 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10554 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
 
-Universe rematched (available + candidates, after dropping Finder duplicates): **4915**. After filter: **418** available, **4497** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / private: **0**. Unmatched HF video files auto-added: **0** (default is none).
+Universe rematched (available + candidates, after dropping Finder duplicates): **4978**. After filter: **419** available, **4559** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / private: **1**. Unmatched HF video files auto-added: **0** (default is none).
 
 ## Counts
 
 | Family | on Graydient | still to add | available | candidates |
 |---|---:|---:|---:|---:|
-| MiniMax H3 | 280 | 0 | 280 | 1087 |
-| Wan | 80 | 13 | 93 | 2659 |
-| LTX | 42 | 3 | 45 | 751 |
-| **Total** | 402 | 16 | 418 | 4497 |
+| MiniMax H3 | 281 | 0 | 281 | 1143 |
+| Wan | 80 | 13 | 93 | 2662 |
+| LTX | 42 | 3 | 45 | 754 |
+| **Total** | 403 | 16 | 419 | 4559 |
 
-HF weight files reviewed: **21203**. HF weight files matched to a catalog or candidate row: **430**.
+HF weight files reviewed: **21225**. HF weight files matched to a catalog or candidate row: **431**.
 
 ## Still to add to Graydient
 
