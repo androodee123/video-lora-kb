@@ -2,6 +2,10 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-14
+
+Counts: on Graydient 403 · to add 16 · candidates 4619. Moved candidate→available 0, added 0, became on Graydient 0, removed 0, new candidates 60.
+
 ## 2026-12-07
 
 Counts: on Graydient 403 · to add 16 · candidates 4559. Moved candidate→available 0, added 1, became on Graydient 0, removed 0, new candidates 62.

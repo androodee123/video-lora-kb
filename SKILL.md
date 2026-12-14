@@ -19,9 +19,9 @@ Names below use catalog slugs. Family tables: `families/*`. **To match a draft p
 ---
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-12-07)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-12-14)
 
-On Graydient **403** · to add to Graydient **16** · available **419** · ingest candidates **4559** (H3 281, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
+On Graydient **403** · to add to Graydient **16** · available **419** · ingest candidates **4619** (H3 281, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
 
 **Recently became available on Graydient (newest first, max 20):**
 
@@ -48,16 +48,16 @@ On Graydient **403** · to add to Graydient **16** · available **419** · inges
 
 **Newest ingest candidates found by the weekly update (proposals only, nothing auto-downloads; max 10):**
 
-- 2026-12-07 `missionary-minimax-h3-i2v-lora-renderoverse-edition` (H3) — missionary_renderoverse — https://civitai.com/models/3071886?modelVersionId=3499342
-- 2026-12-07 `cowgirl-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cowgirl_renderoverse — https://civitai.com/models/3071884?modelVersionId=3499340
-- 2026-12-07 `cock-kissing-anima-minimax-h3` (H3) — give kisses to the penis with soft smacking sound — https://civitai.com/models/2703348?modelVersionId=3506081
-- 2026-12-07 `cumshot-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cumshot_renderoverse — https://civitai.com/models/3071889?modelVersionId=3499346
-- 2026-12-07 `rub-it-baby-minimax-h3-i2v-lora-renderoverse-edition` (H3) — rubbing_renderoverse — https://civitai.com/models/3071890?modelVersionId=3499347
-- 2026-12-07 `cum-inside-minimax-h3-i2v-lora-renderoverse-edition` (H3) — cum_inside_renderoverse — https://civitai.com/models/3071933?modelVersionId=3499450
-- 2026-12-07 `cxy-pov-kiss-h3` (H3) — pov kiss — https://civitai.com/models/3074570?modelVersionId=3503383
-- 2026-12-07 `h3-reverse-footjob` (H3) — footjob. The woman's feet are upside down. The woman begins performing a footjob on the man. The woman brings her feet together on either side of the man's penis. her toes splay as the tips of her toes press against the sides of the viewer's penis. She moves her feet up and down. — https://civitai.com/models/3072895?modelVersionId=3500835
-- 2026-12-07 `blowjob-v1-minimax-h3-i2v-lora-renderoverse-edition` (H3) — blowjob_renderoverse — https://civitai.com/models/3070063?modelVersionId=3496640
-- 2026-12-07 `minimax-h3-movement-speed-slider` (H3) — trigger not stated — https://civitai.com/models/3069540?modelVersionId=3495841
+- 2026-12-14 `aqua-konosuba-god-s-blessing-on-this-wonderful-world-aiconviction` (LTX2) — Aqua from Konosuba, long hair, blue eyes, hair ornament, very long hair, aqua-blue hair, hair rings, single hair ring, hair bobbles, medium breast,, Aqua from Konosuba, long hair, blue eyes, hair ornament, very long hair, aqua-blue hair, hair rings, single hair ring, hair bobbles, medium breast, skirt, shirt, thighhighs, bare shoulders, detached sleeves, white thighhighs, blue skirt, blue shirt, green bow, — https://civitai.com/models/1567085?modelVersionId=3509097
+- 2026-12-14 `cxy-kiss-h3` (H3) — trigger not stated — https://civitai.com/models/3081769?modelVersionId=3514273
+- 2026-12-14 `ratatatat74-artstyle-aiconviction` (LTX2) — Ratatatat74 Artstyle — https://civitai.com/models/2080614?modelVersionId=3513971
+- 2026-12-14 `natural-facial-motion` (H3) — trigger not stated — https://civitai.com/models/3076053?modelVersionId=3505618
+- 2026-12-14 `spread-butterfly-pussy-h3` (H3) — trigger not stated — https://civitai.com/models/3077281?modelVersionId=3507372
+- 2026-12-14 `against-glass-moss-minimax` (H3) — againtgl4ss — https://civitai.com/models/3079625?modelVersionId=3516146
+- 2026-12-14 `afrobull-artstyle` (LTX2) — Afrobull Artstyle — https://civitai.com/models/2256306?modelVersionId=3509121
+- 2026-12-14 `big-boobs-for-minimax-h3` (H3) — b00bsH3 — https://civitai.com/models/3077896?modelVersionId=3508284
+- 2026-12-14 `bbc-snowbunny-minimax-h3` (H3) — trigger not stated — https://civitai.com/models/3076698?modelVersionId=3506536
+- 2026-12-14 `puffyluv-minimax-h3-puffy-nipples` (H3) — puffyluv — https://civitai.com/models/3081931?modelVersionId=3514538
 
 Recipes below are curated; newly available LoRAs appear in the family pages (`families/`) and here until a recipe is updated.
 <!-- AUTO-UPDATE:END -->
