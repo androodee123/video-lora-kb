@@ -2,6 +2,28 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-19
+
+Counts: on Graydient 429 · to add 16 · candidates 4593. Moved candidate→available 26, added 0, became on Graydient 0, removed 0, new candidates 0.
+
+Candidates now on Graydient (moved to available):
+- `minimax-h3-wan2-2-i2v-a14b-futanari-transformation-futanarization-lora` (H3) — futanaei transformation, penis growth — https://civitai.com/models/1911812?modelVersionId=3212000
+- `aziib-pixel-style` (H3) — aziib pixel style — https://civitai.com/models/672328?modelVersionId=3403752
+- `hip-grinding-h3` (H3) — her hips grinding — https://civitai.com/models/3060078?modelVersionId=3482336
+- `lipples-minimax-h3` (H3) — lipple — https://civitai.com/models/2863855?modelVersionId=3235283
+- `cxy-kiss-h3` (H3) — trigger not stated — https://civitai.com/models/3081769?modelVersionId=3514273
+- `spread-butterfly-pussy-h3` (H3) — trigger not stated — https://civitai.com/models/3077281?modelVersionId=3507372
+- `tied-spread-eagle-dildo-machine-magic-wand` (H3) — tied spread-eagle pose, using a dildo sex machine while experiencing Hitachi Magic Wand vibrator stimulation — https://civitai.com/models/3063580?modelVersionId=3487472
+- `cxy-pov-kiss-h3` (H3) — pov kiss — https://civitai.com/models/3074570?modelVersionId=3503383
+- `warped-female-body-parts-for-minimax-h3` (H3) — sloped_breasts, perfect_breasts, pointy_breasts, puffy_nipples, natural_breasts, fake_breasts, saggy_breasts, huge_breasts, large_breasts, medium_breasts, small_breasts, very_small_breasts — https://civitai.com/models/3059754?modelVersionId=3481878
+- `puffyluv-minimax-h3-puffy-nipples` (H3) — puffyluv — https://civitai.com/models/3081931?modelVersionId=3514538
+- `footjob-insert-into-the-penis-urethra-v1-0` (H3) — trigger not stated — https://civitai.com/models/2936001?modelVersionId=3323407
+- `st-real-beautiful-minimax-h3-base-epoch-15` (H3) — trigger not stated — https://civitai.com/models/3072630?modelVersionId=3500458
+- `lineless-chibi-pastel-style` (H3) — lineless chibi pastel style — https://civitai.com/models/3063655?modelVersionId=3500168
+- `e621-r34-general-nsfw-minimax-h3` (H3) — trigger not stated — https://civitai.com/models/3064795?modelVersionId=3489209
+- `licking-sucking-balls-h3-101` (H3) — Ba11s — https://civitai.com/models/3062984?modelVersionId=3486779
+- … and 11 more
+
 ## 2026-12-14
 
 Counts: on Graydient 403 · to add 16 · candidates 4619. Moved candidate→available 0, added 0, became on Graydient 0, removed 0, new candidates 60.

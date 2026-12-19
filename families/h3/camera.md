@@ -1,6 +1,6 @@
 # H3: Camera
 
-12 available Graydient LoRAs (12 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+15 available Graydient LoRAs (15 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -14,10 +14,13 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `mmh3-locked-stabilization-camera-locked-to-h3` | `the camera is centred on`, `lockstab` | 1 | not stated | MMH3 - Locked Stabilization (Camera locked to target) | 2,806 | on Graydient, verified | [CivitAI](https://civitai.com/models/2975645?modelVersionId=3372549), [HF](https://huggingface.co/Octavian123/civit/blob/main/mmh3-locked-stabilization-camera-locked-to-h3.safetensors) |
 | `crash-zoom-minimax-h3` | `crash_zm` | not stated | not stated | Crash Zoom | 1,526 | on Graydient, verified | [CivitAI](https://civitai.com/models/2912041?modelVersionId=3294020), [HF](https://huggingface.co/Octavian123/civit/blob/main/crash-zoom-minimax-h3.safetensors) |
 | `minimax-h3-orb360-cardspin-h3` | `ORB360_CARDSPIN`, `ORB360_CW` | 1.0 | I2V | MiniMax-H3 ORB360 CardSpin | 1,440 | on Graydient, verified | [CivitAI](https://civitai.com/models/2969628?modelVersionId=3370581), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-orb360-cardspin-h3.safetensors) |
+| `cxy-pov-kiss-h3` | `pov kiss` | not stated | not stated | Cxy Pov Kiss H3 | 780 | on Graydient, verified | [CivitAI](https://civitai.com/models/3074570?modelVersionId=3503383), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-pov-kiss-h3.safetensors) |
 | `smart-glasses-pov-minimax-h3` | `povsint` | not stated | I2V and T2V | Smart Glasses POV - MiniMax H3 | 712 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040975?modelVersionId=3456452), [HF](https://huggingface.co/Octavian123/civit2/blob/main/smart-glasses-pov-minimax-h3.safetensors) |
 | `friend-s-pov-minimax-h3` | `celsint` | not stated | I2V and T2V | Friend's POV - MiniMax H3 | 419 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040960?modelVersionId=3456437), [HF](https://huggingface.co/Octavian123/civit2/blob/main/friend-s-pov-minimax-h3.safetensors) |
 | `minimax-h3-t2v-i2v-gpovxxx-h3` | `minimax h3 t2v i2v gpovxxx h3` | not stated | I2V and T2V | Minimax-H3-T2V_I2V-GPovxxx | 207 | on Graydient, verified | [CivitAI](https://civitai.com/models/2893972?modelVersionId=3272198), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-t2v-i2v-gpovxxx-h3.safetensors) |
 | `earth-from-iss-low-earth-orbit-planetary-v-h3` | — | not stated | not stated | Earth from ISS | 164 | on Graydient, verified | [CivitAI](https://civitai.com/models/3044877?modelVersionId=3461417), [HF](https://huggingface.co/Octavian123/civit2/blob/main/earth-from-iss-low-earth-orbit-planetary-v-h3.safetensors) |
+| `blowjob-ass-up-101-h3` | — | not stated | I2V and T2V | Blowjob ass up 101 h3 | 90 | on Graydient, verified | [CivitAI](https://civitai.com/models/3045872?modelVersionId=3462716), [HF](https://huggingface.co/Octavian123/civit3/blob/main/blowjob-ass-up-101-h3.safetensors) |
+| `passint-camera-tour-minimax-h3` | `passint` | not stated | I2V | Passint Camera Tour - MiniMax H3 | 61 | on Graydient, verified | [CivitAI](https://civitai.com/models/3059460?modelVersionId=3481415), [HF](https://huggingface.co/Octavian123/civit3/blob/main/passint-camera-tour-minimax-h3.safetensors) |
 
 ## Suggest ingest
 
@@ -133,6 +136,22 @@ Source: [CivitAI](https://civitai.com/models/2912041?modelVersionId=3294020), [H
 Compatibility: mode: I2V; Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
 
 Source: [CivitAI](https://civitai.com/models/2969628?modelVersionId=3370581), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-orb360-cardspin-h3.safetensors)
+
+### `LoRA.safetensors`
+
+**Cxy Pov Kiss H3**
+- base `MiniMax H3` · not stated · strength: not stated · triggers: `pov kiss` · on Graydient
+
+Example prompt (from the images API, page, or sidecar; never invented):
+
+
+```
+s Prompt 1 pov kiss. In an extreme close-up of her mouth, she flicks her tongue over her lower lip and moves it from side to side. She leans closer and licks the screen with her tongue pressed flat against it. Prompt 2 pov kiss. In a slightly angled close-up of her face, she closes her eyes and repeatedly puckers her glossy lips toward the camera. She relaxes her mouth and eases back. Prompt 3 pov kiss. In a close-up of her face, she tilts her head and presses her puckered lips against the screen with her eyes closed. She opens her mouth and curls her tongue up across her upper lip. Enjoy experimenting with the LoRA, and feel free to share your results and feedback! Thank you for your continued support. It's good to be back!
+```
+
+Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
+
+Source: [CivitAI](https://civitai.com/models/3074570?modelVersionId=3503383), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-pov-kiss-h3.safetensors)
 
 ### `smart-glasses-pov-minimax-h3.safetensors`
 

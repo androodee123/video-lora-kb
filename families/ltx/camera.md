@@ -1,6 +1,6 @@
 # LTX2: Camera
 
-5 available Graydient LoRAs (5 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+6 available Graydient LoRAs (6 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -10,6 +10,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `h3-ltx2-riding-pov-i2v` | `Riding backshot animation`, `Riding frontshot animation`, `moaning and wet slapping sounds`, `heavy breathing`, `relief` | 0.5–0.8 | I2V | H3/LTX2 Riding pov (I2V) | 34,267 | on Graydient, verified | [CivitAI](https://civitai.com/models/2446218?modelVersionId=2754108), [HF](https://huggingface.co/Octavian123/civit/blob/main/riding_fbs_animation_10Eros_i2v_v1.0.safetensors) |
 | `ltx-2-takerpov-lora-v1-2` | `LTX-2_takerpov_lora_v1.2`, `LTX takerpov`, `takerpov1`, `taker pov` | 0.8–1.0 | I2V | LTX 10Eros & LTX-2 I2V Taker pov LoRA | 1,922 | on Graydient, verified | [CivitAI](https://civitai.com/models/2331070?modelVersionId=2692374), [HF](https://huggingface.co/Octavian123/civit2/blob/main/ltx-2-takerpov-lora-v1-2.safetensors) |
 | `handjob-fingers-pov-ltx2` | — | not stated | I2V and T2V | Handjob Fingers POV | 1,148 | on Graydient, verified | [CivitAI](https://civitai.com/models/2898794?modelVersionId=3277525), [HF](https://huggingface.co/Octavian123/civit/blob/main/handjob-fingers-pov-ltx2.safetensors) |
+| `cum-splash-on-pov-ltx2` | `cumsplash` | not stated | I2V | Cum Splash on POV (LTX2) | 766 | on Graydient, verified | [CivitAI](https://civitai.com/models/2362500?modelVersionId=2657002), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cum-splash-on-pov-ltx2.safetensors) |
 | `pov-missionary-bouncy-bouncy` | `POV missionary, bouncing breasts up and down, mouth open moaning, arms up hands behind head, rhythmic up and down movement, 1girl,` | not stated | not stated | POV Missionary! Bouncy Bouncy! | 466 | on Graydient, verified | [CivitAI](https://civitai.com/models/2888493?modelVersionId=3265418), [HF](https://huggingface.co/Octavian123/civit/blob/main/AA_ILU_Basic_Poses - V1 - V1.safetensors) |
 
 ## Suggest ingest

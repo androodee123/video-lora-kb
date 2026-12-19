@@ -1,23 +1,23 @@
 # Accessibility report
 
-Generated 14 Dec 2026, 08:08 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/private` (22291 combined paths, 21225 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10554 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
+Generated 19 Dec 2026, 09:14 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, `Octavian123/private` (32996 combined paths, 31695 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10554 paths, `Octavian123/civit3` 10120 paths, `Octavian123/civit4` 585 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
 
-Universe rematched (available + candidates, after dropping Finder duplicates): **5038**. After filter: **419** available, **4619** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / private: **0**. Unmatched HF video files auto-added: **0** (default is none).
+Universe rematched (available + candidates, after dropping Finder duplicates): **5038**. After filter: **445** available, **4593** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / civit3 / civit4 / private: **26**. Unmatched HF video files auto-added: **0** (default is none).
 
 ## Counts
 
 | Family | on Graydient | still to add | available | candidates |
 |---|---:|---:|---:|---:|
-| MiniMax H3 | 281 | 0 | 281 | 1192 |
-| Wan | 80 | 13 | 93 | 2666 |
-| LTX | 42 | 3 | 45 | 761 |
-| **Total** | 403 | 16 | 419 | 4619 |
+| MiniMax H3 | 301 | 0 | 301 | 1172 |
+| Wan | 85 | 13 | 98 | 2661 |
+| LTX | 43 | 3 | 46 | 760 |
+| **Total** | 429 | 16 | 445 | 4593 |
 
-HF weight files reviewed: **21225**. HF weight files matched to a catalog or candidate row: **431**.
+HF weight files reviewed: **31695**. HF weight files matched to a catalog or candidate row: **484**.
 
 ## Still to add to Graydient
 
-16 installed RAID video LoRAs have no matching file in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/private`. They stay in `data/loras.jsonl` labelled `to add to Graydient (no public source; needs local upload)` when they have no public source URL (local upload required). See `data/graydient_ingest_queue.md`.
+16 installed RAID video LoRAs have no matching file in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, `Octavian123/private`. They stay in `data/loras.jsonl` labelled `to add to Graydient (no public source; needs local upload)` when they have no public source URL (local upload required). See `data/graydient_ingest_queue.md`.
 
 | family | slug / file | RAID path | status |
 |---|---|---|---|
@@ -46,7 +46,7 @@ HF weight files reviewed: **21225**. HF weight files matched to a catalog or can
 
 - Unmatched HF video files were not auto-added in this run. Only existing catalog and candidate rows can be promoted. Pass --add-unmatched to include them.
 - moss/ and *-moss.safetensors were treated as image (KroMoss / Krea) unless an exact catalog video-row match already used the file.
-- Official Hugging Face packs (lightx2v, Lightricks IC-LoRAs, etc.) stay in candidates.jsonl unless the same weights were also uploaded to Octavian123/civit, Octavian123/civit2, or Octavian123/private, or are on the RAID. They are scored high for ingest because they fill utility gaps, but they are not treated as already accessible.
+- Official Hugging Face packs (lightx2v, Lightricks IC-LoRAs, etc.) stay in candidates.jsonl unless the same weights were also uploaded to Octavian123/civit, Octavian123/civit2, Octavian123/civit3, Octavian123/civit4, or Octavian123/private, or are on the RAID. They are scored high for ingest because they fill utility gaps, but they are not treated as already accessible.
 - Version forks (e.g. `…-v2-h3` on RAID vs `…-h3` on Graydient) are not merged. Each slug is its own row. When Graydient registered a concept under a distinct slug (for example `minimax-h3-t2v-i2v-doublefuck-h3-v2`), that name is stored in `graydient_slug` on the catalog row.
 - Exact slug/file matches are kept even when the RAID family and the filename suffix disagree (H3 ports whose slugs still end in `-wan`).
 

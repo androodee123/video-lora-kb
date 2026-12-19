@@ -1,6 +1,6 @@
 # H3: Style
 
-50 available Graydient LoRAs (50 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+56 available Graydient LoRAs (56 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -13,6 +13,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `doggy-style-leg-up-h3` | `doggystyle leg up sex` | not stated | not stated | Doggy Style - Leg Up | 10,870 | on Graydient, verified | [CivitAI](https://civitai.com/models/1993262?modelVersionId=3303351), [HF](https://huggingface.co/Octavian123/civit/blob/main/doggy-style-leg-up-h3.safetensors) |
 | `mmh3-realism-slider-h3` | — | not stated | not stated | [MMH3] Realism Slider | 9,583 | on Graydient, verified | [CivitAI](https://civitai.com/models/3014078?modelVersionId=3421124), [HF](https://huggingface.co/Octavian123/civit/blob/main/mmh3-realism-slider-h3.safetensors) |
 | `2dan1m-2d-animated-nsfw` | `2dan1m` | 0.8–1.0 | I2V | 2dan1m - 2D Animated NSFW | 9,011 | on Graydient, verified | [CivitAI](https://civitai.com/models/2860624?modelVersionId=3259966), [HF](https://huggingface.co/Octavian123/civit/blob/main/2dan1m - 2D Animated NSFW - v2.0α - preview - 2dan1m_fl2va_768-000000.safetensors) |
+| `aziib-pixel-style` | `aziib pixel style` | not stated | not stated | Aziib Pixel Style | 6,400 | on Graydient, verified | [CivitAI](https://civitai.com/models/672328?modelVersionId=3403752), [HF](https://huggingface.co/Octavian123/civit3/blob/main/aziib-pixel-style-h3.safetensors) |
 | `bobby-s-general-purpose-h-anime-h3` | `2D-animated` | not stated | I2V and T2V | Bobby's General Purpose H-LoRA[Anime] | 6,295 | on Graydient, verified | [CivitAI](https://civitai.com/models/2821851?modelVersionId=3270361), [HF](https://huggingface.co/Octavian123/civit/blob/main/bobby-s-general-purpose-h-anime-h3.safetensors) |
 | `h3-jiggle-walk-h3` | `JGLWLK`, `BWALK` | not stated | not stated | H3 JIGGLE WALK | 6,187 | on Graydient, verified | [CivitAI](https://civitai.com/models/2902567?modelVersionId=3282190), [HF](https://huggingface.co/Octavian123/civit/blob/main/h3-jiggle-walk-h3.safetensors) |
 | `h3-grindtime` | — | 1.0 | I2V | H3 Grindtime | 4,771 | on Graydient, verified | [CivitAI](https://civitai.com/models/2862363?modelVersionId=3233508), [HF](https://huggingface.co/Octavian123/civit/blob/main/H3 Grindtime - v1.0 - grindtime_v1_h3_motion_r16.safetensors) |
@@ -25,6 +26,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `minimax-h3-2d-anime-realism-style-slider-h3` | — | not stated | T2V | MiniMax H3 — 2D Anime ↔ Realism Style Slider | 1,849 | on Graydient, verified | [CivitAI](https://civitai.com/models/2980230?modelVersionId=3378274), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-2d-anime-realism-style-slider-h3.safetensors) |
 | `minimax-h3-digital-art-style-h3` | `flat cel shading, bold outlines, multi colors` | not stated | not stated | Minimax H3 Digital Art Style | 1,693 | on Graydient, verified | [CivitAI](https://civitai.com/models/2930448?modelVersionId=3404381), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-digital-art-style-h3.safetensors) |
 | `gc-anime-style-ver-minimaxh3-h3` | `gc_anime_style` | not stated | not stated | GC ANIME STYLE ver.minimaxH3 | 1,508 | on Graydient, verified | [CivitAI](https://civitai.com/models/2951323?modelVersionId=3393865), [HF](https://huggingface.co/Octavian123/civit/blob/main/gc-anime-style-ver-minimaxh3-h3.safetensors) |
+| `cxy-kiss-h3` | — | 0.6–1; 1 | not stated | Cxy Kiss H3 | 1,447 | on Graydient, verified | [CivitAI](https://civitai.com/models/3081769?modelVersionId=3514273), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-kiss-h3.safetensors) |
 | `rvr-style-minimax-h3` | `rvrC1tr0n,` | not stated | not stated | Rvr Style [Minimax H3] | 1,393 | on Graydient, verified | [CivitAI](https://civitai.com/models/2945749?modelVersionId=3335576), [HF](https://huggingface.co/Octavian123/civit2/blob/main/rvr-style-minimax-h3.safetensors) |
 | `1980s-action-cartoon-style-h3` | `80sAdvToonStyle`, `80s-ActionToon-Style` | not stated | not stated | 1980s Action Cartoon Style | 1,224 | on Graydient, verified | [CivitAI](https://civitai.com/models/3005169?modelVersionId=3429121), [HF](https://huggingface.co/Octavian123/civit/blob/main/1980s-action-cartoon-style-h3.safetensors) |
 | `hataraki-ari-style-h3` | `hataraki ari` | not stated | not stated | Hataraki Ari Style | 1,145 | on Graydient, verified | [CivitAI](https://civitai.com/models/1040711?modelVersionId=3439236), [HF](https://huggingface.co/Octavian123/civit2/blob/main/hataraki-ari-style-h3.safetensors) |
@@ -32,6 +34,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `body-oil-minimax-h3` | — | not stated | not stated | Body_oil_MiniMax-H3 | 974 | on Graydient, verified | [CivitAI](https://civitai.com/models/3015161?modelVersionId=3422507), [HF](https://huggingface.co/Octavian123/civit/blob/main/body-oil-minimax-h3.safetensors) |
 | `anime-pussy-h3` | `very detailed pussy` | not stated | not stated | anime Pussy | 944 | on Graydient, verified | [CivitAI](https://civitai.com/models/2944284?modelVersionId=3333747), [HF](https://huggingface.co/Octavian123/civit/blob/main/anime-pussy-h3.safetensors) |
 | `minimax-h3-image-anime-classic-hd-h3` | — | not stated | not stated | MOSS/MiniMax H3 Image Anime Classic HD | 880 | on Graydient, verified | [CivitAI](https://civitai.com/models/3017030?modelVersionId=3466709), [HF](https://huggingface.co/Octavian123/civit2/blob/main/minimax-h3-image-anime-classic-hd-h3.safetensors) |
+| `cxy-pov-kiss-h3` | `pov kiss` | not stated | not stated | Cxy Pov Kiss H3 | 780 | on Graydient, verified | [CivitAI](https://civitai.com/models/3074570?modelVersionId=3503383), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-pov-kiss-h3.safetensors) |
 | `rb-retro-h3` | `rb_retro` | not stated | not stated | rb retro | 718 | on Graydient, verified | [CivitAI](https://civitai.com/models/2335685?modelVersionId=3343552), [HF](https://huggingface.co/Octavian123/civit/blob/main/rb-retro-h3.safetensors) |
 | `smart-glasses-pov-minimax-h3` | `povsint` | not stated | I2V and T2V | Smart Glasses POV - MiniMax H3 | 712 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040975?modelVersionId=3456452), [HF](https://huggingface.co/Octavian123/civit2/blob/main/smart-glasses-pov-minimax-h3.safetensors) |
 | `cyberpunk-edgerunners-style-h3-ltx-2-3-h3` | `2D animated Scene in the style of Cyberpunk Anime Edgerunners, Featuring Rebecca a woman with pale skin, green hair, pink tattoos, red sclera, green iris and pink pupils.   The Setting:   She is wearing: Her usual black and green jacket and shoes combo with hair accessory   In this scene:` | not stated | not stated | Rebecca (Cyberpunk Edgerunners) for Krea2/Minimax H3 | 711 | on Graydient, verified | [CivitAI](https://civitai.com/models/3000556?modelVersionId=3403673), [HF](https://huggingface.co/Octavian123/civit/blob/main/cyberpunk-edgerunners-style-h3-ltx-2-3-h3.safetensors) |
@@ -43,6 +46,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `manga-tone-rendering-for-minimax-h3` | — | 1.0 | not stated | Manga Tone Rendering LoRA for MiniMax H3 | 556 | on Graydient, verified | [CivitAI](https://civitai.com/models/2930172?modelVersionId=3316189), [HF](https://huggingface.co/Octavian123/civit/blob/main/manga-tone-rendering-for-minimax-h3.safetensors) |
 | `sketch-irl-minimax-h3` | `SKETCHIRL, hand-drawn` | not stated | not stated | Sketch IRL (MiniMax H3) | 508 | on Graydient, verified | [CivitAI](https://civitai.com/models/2977672?modelVersionId=3375087), [HF](https://huggingface.co/Octavian123/civit/blob/main/sketch-irl-minimax-h3.safetensors) |
 | `friend-s-pov-minimax-h3` | `celsint` | not stated | I2V and T2V | Friend's POV - MiniMax H3 | 419 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040960?modelVersionId=3456437), [HF](https://huggingface.co/Octavian123/civit2/blob/main/friend-s-pov-minimax-h3.safetensors) |
+| `lineless-chibi-pastel-style` | `lineless chibi pastel style` | not stated | not stated | Lineless Chibi Pastel Style | 356 | on Graydient, verified | [CivitAI](https://civitai.com/models/3063655?modelVersionId=3500168), [HF](https://huggingface.co/Octavian123/civit3/blob/main/lineless-chibi-pastel-style-h3.safetensors) |
 | `analog-print-blackwhite-h3` | `analog_print_blackwhite` | 0.7–0.9 | not stated | analog_print_blackwhite | 301 | on Graydient, verified | [CivitAI](https://civitai.com/models/3023069?modelVersionId=3432851), [HF](https://huggingface.co/Octavian123/civit/blob/main/analog-print-blackwhite-h3.safetensors) |
 | `crayon-drawings-minimax-h3-style-h3` | `crayonstyle` | not stated | I2V and T2V | Crayon Drawings - MiniMax H3 Style LoRA | 278 | on Graydient, verified | [CivitAI](https://civitai.com/models/2992920?modelVersionId=3394016), [HF](https://huggingface.co/Octavian123/civit/blob/main/crayon-drawings-minimax-h3-style-h3.safetensors) |
 | `ink-wash-illustration-h3` | `inkSumi` | not stated | not stated | Ink Wash Illustration | 253 | on Graydient, verified | [CivitAI](https://civitai.com/models/3023771?modelVersionId=3433780), [HF](https://huggingface.co/Octavian123/civit/blob/main/ink-wash-illustration-h3.safetensors) |
@@ -50,6 +54,8 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `books-world-morph-h3` | `books` | not stated | not stated | Books - World Morph | 166 | on Graydient, verified | [CivitAI](https://civitai.com/models/2994894?modelVersionId=3396506), [HF](https://huggingface.co/Octavian123/civit/blob/main/books-world-morph-h3.safetensors) |
 | `graycolor-3d-animation-mmh3` | `gc_3d_anime, high-end semi-realistic 3D anime CGI, exaggerated anatomical proportions, glossy realistic skin, detailed PBR materials, polished metallic surfaces, dramatic hard sunlight, sharp specular highlights, cinematic 3D game rendering.` | not stated | not stated | GrayColor 3D Animation(MMH3) | 142 | on Graydient, verified | [CivitAI](https://civitai.com/models/3074491?modelVersionId=3503268), [HF](https://huggingface.co/Octavian123/civit/blob/main/lora.TA_trained.safetensors) |
 | `neon-blackpink-pink-edge-glow-style-h3` | `n30nC1tron,`, `Anime style, n30nC1tron, neon-pink outlined,` | not stated | not stated | Neon BlackPink: Pink Edge Glow Style [H3] | 126 | on Graydient, verified | [CivitAI](https://civitai.com/models/3005852?modelVersionId=3410409), [HF](https://huggingface.co/Octavian123/civit2/blob/main/neon-blackpink-pink-edge-glow-style-h3.safetensors) |
+| `passint-camera-tour-minimax-h3` | `passint` | not stated | I2V | Passint Camera Tour - MiniMax H3 | 61 | on Graydient, verified | [CivitAI](https://civitai.com/models/3059460?modelVersionId=3481415), [HF](https://huggingface.co/Octavian123/civit3/blob/main/passint-camera-tour-minimax-h3.safetensors) |
+| `opsint-anime-opening-multi-shot-cuts-minimax-h3` | `opsint` | not stated | I2V and T2V | Opsint · Anime Opening, Multi-Shot Cuts - MiniMax H3 | 6 | on Graydient, verified | [CivitAI](https://civitai.com/models/3076170?modelVersionId=3505794), [HF](https://huggingface.co/Octavian123/civit3/blob/main/opsint-anime-opening-multi-shot-cuts-minim-h3.safetensors) |
 | `disney-style-h3` | `In the style of Disney animation` | not stated | not stated | disney style | — | on Graydient, unverified | [CivitAI](https://civitai.com/models/2784600), [HF](https://huggingface.co/Octavian123/civit/blob/main/disney-style-h3.safetensors) |
 | `doggy-style-sex-h3` | `doggy style sex h3` | not stated | not stated | doggy style sex | — | on Graydient, unverified | [CivitAI](https://civitai.com/models/2920568), [HF](https://huggingface.co/Octavian123/civit/blob/main/doggy-style-sex-h3.safetensors) |
 | `haijme-sorayama-style-h3` | — | not stated | not stated | haijme sorayama style | — | on Graydient, unverified | [HF](https://huggingface.co/Octavian123/civit2/blob/main/haijme-sorayama-style-h3.safetensors) |
@@ -262,6 +268,15 @@ Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install clai
 
 Source: [CivitAI](https://civitai.com/models/2951323?modelVersionId=3393865), [HF](https://huggingface.co/Octavian123/civit/blob/main/gc-anime-style-ver-minimaxh3-h3.safetensors)
 
+### `cxy_kiss_v05.safetensors`
+
+**Cxy Kiss H3**
+- base `MiniMax H3` · not stated · strength (stated): 0.6–1; 1 · on Graydient
+
+Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
+
+Source: [CivitAI](https://civitai.com/models/3081769?modelVersionId=3514273), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-kiss-h3.safetensors)
+
 ### `rvr-style-minimax-h3.safetensors`
 
 **Rvr Style [Minimax H3]**
@@ -327,6 +342,22 @@ Source: [CivitAI](https://civitai.com/models/2994884?modelVersionId=3396509), [H
 Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
 
 Source: [CivitAI](https://civitai.com/models/2944284?modelVersionId=3333747), [HF](https://huggingface.co/Octavian123/civit/blob/main/anime-pussy-h3.safetensors)
+
+### `LoRA.safetensors`
+
+**Cxy Pov Kiss H3**
+- base `MiniMax H3` · not stated · strength: not stated · triggers: `pov kiss` · on Graydient
+
+Example prompt (from the images API, page, or sidecar; never invented):
+
+
+```
+s Prompt 1 pov kiss. In an extreme close-up of her mouth, she flicks her tongue over her lower lip and moves it from side to side. She leans closer and licks the screen with her tongue pressed flat against it. Prompt 2 pov kiss. In a slightly angled close-up of her face, she closes her eyes and repeatedly puckers her glossy lips toward the camera. She relaxes her mouth and eases back. Prompt 3 pov kiss. In a close-up of her face, she tilts her head and presses her puckered lips against the screen with her eyes closed. She opens her mouth and curls her tongue up across her upper lip. Enjoy experimenting with the LoRA, and feel free to share your results and feedback! Thank you for your continued support. It's good to be back!
+```
+
+Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
+
+Source: [CivitAI](https://civitai.com/models/3074570?modelVersionId=3503383), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-pov-kiss-h3.safetensors)
 
 ### `rb-retro-h3.safetensors`
 
@@ -500,6 +531,32 @@ Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install clai
 
 Source: [CivitAI](https://civitai.com/models/3005852?modelVersionId=3410409), [HF](https://huggingface.co/Octavian123/civit2/blob/main/neon-blackpink-pink-edge-glow-style-h3.safetensors)
 
+### `opsint-minimaxh3-v1.safetensors`
+
+**Opsint · Anime Opening, Multi-Shot Cuts - MiniMax H3**
+- base `MiniMax H3` · I2V and T2V · strength: not stated · triggers: `opsint` · on Graydient
+
+Example prompt (from the images API, page, or sidecar; never invented):
+
+
+```
+`integrated_multimodal_description: [Shot 1] 2D-animated, an opsint opening, soft watercolor backgrounds with thin ink lines, snow white and lantern red. A close-up of Tsubaki, a gorgeous woman with long black hair tied up with a red ribbon, dark brown eyes with clear pupils, a red camellia tattoo on her left shoulder, a slim, toned body, in a dark red kimono jacket over a white kimono, standing in the falling snow at night. She holds still while snow gathers in her hair and the red ribbon drifts in the wind, then slowly lifts her eyes toward the camera.
+
+[Shot 2] At 00:03.920, the camera cuts to a long wide shot from behind: Tsubaki, small in the frame, walks slowly up a steaming snowy slope of a hot-spring town, the paper lanterns along the street lighting up one by one ahead of her.
+
+[Shot 3] At 00:05.990, the camera cuts to a wide shot of white masks appearing one by one in the fog behind the bathhouse roofs.
+
+[Shot 4] At 00:07.040, the camera cuts to a close-up of a single white mask, its painted mouth slowly curving into a smile.
+
+[Shot 5] At 00:08.030, the camera cuts to a row of red lanterns going out one after another down the street.
+
+[Shot 6] At 00:08.940, the camera cut
+```
+
+Compatibility: mode: I2V and T2V; speed/distill LoRA — use on the few-step / turbo graph; do not treat as a style LoRA on a full-step pass; Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
+
+Source: [CivitAI](https://civitai.com/models/3076170?modelVersionId=3505794), [HF](https://huggingface.co/Octavian123/civit3/blob/main/opsint-anime-opening-multi-shot-cuts-minim-h3.safetensors)
+
 ### `disney-style-h3.safetensors`
 
 **disney style**
@@ -509,33 +566,4 @@ Source: [CivitAI](https://civitai.com/models/3005852?modelVersionId=3410409), [H
 Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
 
 Source: [CivitAI](https://civitai.com/models/2784600), [HF](https://huggingface.co/Octavian123/civit/blob/main/disney-style-h3.safetensors)
-
-### `doggy-style-sex-h3.safetensors`
-
-**doggy style sex**
-- not stated · strength: not stated · triggers: `doggy style sex h3` · on Graydient
-- **Unverified** — no confirmed live page, or the listed id 404'd.
-
-Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
-
-Source: [CivitAI](https://civitai.com/models/2920568), [HF](https://huggingface.co/Octavian123/civit/blob/main/doggy-style-sex-h3.safetensors)
-
-### `tfm-hanafuda-style-for-minimax-h3.safetensors`
-
-**TFM Hanafuda Style for Minimax H3**
-- base `MiniMax H3` · not stated · strength: not stated · triggers: `tfm hanafuda style for minimax h3` · on Graydient
-
-Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
-
-Source: [CivitAI](https://civitai.com/models/2902682?modelVersionId=3282334), [HF](https://huggingface.co/Octavian123/civit/blob/main/tfm-hanafuda-style-for-minimax-h3.safetensors)
-
-### `tiny-breasts-flat-chest-h3.safetensors`
-
-**tiny breasts flat chest**
-- not stated · strength: not stated · triggers: `tiny breasts flat chest h3` · on Graydient
-- **Unverified** — no confirmed live page, or the listed id 404'd.
-
-Compatibility: Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
-
-Source: [CivitAI](https://civitai.com/models/2761774), [HF](https://huggingface.co/Octavian123/civit/blob/main/tiny-breasts-flat-chest-h3.safetensors)
 

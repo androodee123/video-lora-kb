@@ -19,32 +19,32 @@ Names below use catalog slugs. Family tables: `families/*`. **To match a draft p
 ---
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-12-14)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-12-19)
 
-On Graydient **403** · to add to Graydient **16** · available **419** · ingest candidates **4619** (H3 281, Wan 93, LTX 45 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
+On Graydient **429** · to add to Graydient **16** · available **445** · ingest candidates **4593** (H3 301, Wan 98, LTX 46 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
 
 **Recently became available on Graydient (newest first, max 20):**
 
-- 2026-12-07 `graycolor-3d-animation-mmh3` (H3) — gc_3d_anime, high-end semi-realistic 3D anime CGI, exaggerated anatomical proportions, glossy realistic skin, detailed PBR materials, polished metallic surfaces, dramatic hard sunlight, sharp specular highlights, cinematic 3D game rendering. — https://civitai.com/models/3074491?modelVersionId=3503268
-- 2026-11-23 `whiskface-black-minimax-h3-fl2va-preliminary` (H3) — whiskface-black — https://civitai.com/models/3055926?modelVersionId=3476214
-- 2026-11-23 `whiskface-minimax-h3-fl2v-preliminary` (H3) — whiskface — https://civitai.com/models/3055897?modelVersionId=3476179
-- 2026-11-23 `tit-fuck-101-h3` (H3) — trigger not stated — https://civitai.com/models/3034804?modelVersionId=3448229
-- 2026-11-23 `ear-fuck-wan2-2-i2v-14b-ear-sex` (Wan) — A naked man appears. The man's penis is erect. The man inserts his penis into her ear canal. She is startled and trembling. The man begins to ear sex. — https://civitai.com/models/2550409?modelVersionId=2866173
-- 2026-11-23 `furry-ear-fuck-wan2-2-i2v-14b-animal-ear-sex` (Wan) — Two boys with erect penises appear from the left and right. The two boys place their penises against the holes of her animal ears. Two boys insert their penises into her animal ears. She trembles violently with pleasure. She rolls her eyes, tears streaming down her face. — https://civitai.com/models/2554768?modelVersionId=2871191
-- 2026-11-23 `fighter-transform-gerwalk-wan2-2-i2v-14b-guardian-in-robotech` (Wan) — A sci-fi video focusing on vehicles. A fictional fighter jet transforms. The plane is flying. The plane is a transforming fighter jet, so it transforms like Robotech. A high-speed production. — https://civitai.com/models/2423675?modelVersionId=2725039
-- 2026-11-18 `super-close-up-pussy-and-anus-wan2-2-i2v-14b-2-spread-pussy-and-anus` (Wan) — She forcefully pushes the viewer down. She straddles the viewer. She presses her crotch against the viewer. She presses her pussy in front of the viewer's eyes. Her clitoris is very large. She spreads her pussy wide open. She spreads her anus wide open. Her pussy and anus are shown in close-up. — https://civitai.com/models/2533538?modelVersionId=2847348
-- 2026-11-18 `summon-multiple-boys-and-penises-wan2-2-i2v-14b-before-gang-bang` (Wan) — She is looking at the camera. camera quickly move above her head. She looks up at the camera and smiles. Naked 5 boys surround her. She's smile surrounded by sea of ​​erect 5 large penises. — https://civitai.com/models/2431507?modelVersionId=2734116
-- 2026-11-18 `ultra-super-close-up-pussy-and-anus-wan2-2-i2v-14b-pov-cunnilingus` (Wan) — Her legs spread, giving an extreme close-up of her pussy and anus. Her pussy and anus are spread wide open. Her pussy and anus are shown in very close-up detail. She is looking at viewers with lewd smile. — https://civitai.com/models/2591072?modelVersionId=2910728
-- 2026-11-18 `walking-rotation-wan2-2-i2v-14b-loop-walking-concept` (Wan) — She walks very energetically. She walks sideways to the right. She walks backward. She walks sideways to the left. She walks facing forward. she swings her hips widely. She swings her arms widely. Her hair moves beautifully. — https://civitai.com/models/2481790?modelVersionId=2790285
-- 2026-11-18 `iwara-hentai-mmd-futanari-penis-masturbation-wan2-2-i2v-14b` (Wan) — very lewd and vulgar expression was on her face. She is a hermaphrodite girl. She is holding her penis in her hand. She masturbates her penis with the movements of her large arms and hands. She swings her hand up and down with very large movements. — https://civitai.com/models/2505365?modelVersionId=2816603
-- 2026-11-18 `super-close-up-pussy-and-anus-wan2-2-i2v-14b-2-spread-pussy-and-anus` (Wan) — She forcefully pushes the viewer down. She straddles the viewer. She presses her crotch against the viewer. She presses her pussy in front of the viewer's eyes. Her clitoris is very large. She spreads her pussy wide open. She spreads her anus wide open. Her pussy and anus are shown in close-up. — https://civitai.com/models/2533538?modelVersionId=2847348
-- 2026-11-18 `summon-multiple-boys-and-penises-wan2-2-i2v-14b-before-gang-bang` (Wan) — She is looking at the camera. camera quickly move above her head. She looks up at the camera and smiles. Naked 5 boys surround her. She's smile surrounded by sea of ​​erect 5 large penises. — https://civitai.com/models/2431507?modelVersionId=2734116
-- 2026-11-18 `ultra-super-close-up-pussy-and-anus-wan2-2-i2v-14b-pov-cunnilingus` (Wan) — Her legs spread, giving an extreme close-up of her pussy and anus. Her pussy and anus are spread wide open. Her pussy and anus are shown in very close-up detail. She is looking at viewers with lewd smile. — https://civitai.com/models/2591072?modelVersionId=2910728
-- 2026-11-18 `detailed-penis-h3` (H3) — trigger not stated — https://civitai.com/models/3054540?modelVersionId=3474357
-- 2026-11-18 `slam-bam-wham-clam-slam-ass-ass-slam-on-ground` (H3) — Thick curvy woman, low rear camera angle, in deep squat position. She aggressively lifts her hips then violently slams her huge soft ass into the floor repeatedly, hard impact, strong jiggle and bounce every time. Focused close-up on the ass slam, realistic physics, continuous powerful drops. — https://civitai.com/models/3001881?modelVersionId=3405313
-- 2026-11-18 `extreme-pov-deep-throat-wan2-2-i2v-14b-2-starting-point-for-irrumatio` (Wan) — She happily brings her face close to the man's penis. She sniffs his penis. The man's hands forcefully grab her head. She is forced to perform irrumatio. She swallows his penis very deeply. — https://civitai.com/models/2474906?modelVersionId=2782577
-- 2026-11-18 `extreme-insertion-pov-sex-wan2-2-i2v-14b-insert-2-stomach-bulge` (Wan) — POV Sex Video The man effortlessly lifts her up and inserts his penis in one swift motion. As his enormous penis enters her vagina, it swells up into a rod-like shape, reaching the base of her ribs. She arches her back, shakes her head violently, sticks out her tongue, and convulses violently. — https://civitai.com/models/2523849?modelVersionId=2836618
-- 2026-11-18 `close-up-pussy-and-anus-pov-hands-spreading-it-wide-open-wan2-2-i2v-14b-buukake` (Wan) — A white slime-like substance splashes over her. The camera zooms in on her pussy. The camera's POV hands spread her pussy and asshole wide open. Her pussy is stretched very wide. Her asshole is stretched very wide too. We get a detailed look inside her pussy and asshole. — https://civitai.com/models/2426014?modelVersionId=2727687
+- 2026-12-19 `minimax-h3-wan2-2-i2v-a14b-futanari-transformation-futanarization-lora` (H3) — futanaei transformation, penis growth — https://civitai.com/models/1911812?modelVersionId=3212000
+- 2026-12-19 `aziib-pixel-style` (H3) — aziib pixel style — https://civitai.com/models/672328?modelVersionId=3403752
+- 2026-12-19 `hip-grinding-h3` (H3) — her hips grinding — https://civitai.com/models/3060078?modelVersionId=3482336
+- 2026-12-19 `lipples-minimax-h3` (H3) — lipple — https://civitai.com/models/2863855?modelVersionId=3235283
+- 2026-12-19 `cxy-kiss-h3` (H3) — trigger not stated — https://civitai.com/models/3081769?modelVersionId=3514273
+- 2026-12-19 `spread-butterfly-pussy-h3` (H3) — trigger not stated — https://civitai.com/models/3077281?modelVersionId=3507372
+- 2026-12-19 `tied-spread-eagle-dildo-machine-magic-wand` (H3) — tied spread-eagle pose, using a dildo sex machine while experiencing Hitachi Magic Wand vibrator stimulation — https://civitai.com/models/3063580?modelVersionId=3487472
+- 2026-12-19 `cxy-pov-kiss-h3` (H3) — pov kiss — https://civitai.com/models/3074570?modelVersionId=3503383
+- 2026-12-19 `warped-female-body-parts-for-minimax-h3` (H3) — sloped_breasts, perfect_breasts, pointy_breasts, puffy_nipples — https://civitai.com/models/3059754?modelVersionId=3481878
+- 2026-12-19 `puffyluv-minimax-h3-puffy-nipples` (H3) — puffyluv — https://civitai.com/models/3081931?modelVersionId=3514538
+- 2026-12-19 `footjob-insert-into-the-penis-urethra-v1-0` (H3) — trigger not stated — https://civitai.com/models/2936001?modelVersionId=3323407
+- 2026-12-19 `st-real-beautiful-minimax-h3-base-epoch-15` (H3) — trigger not stated — https://civitai.com/models/3072630?modelVersionId=3500458
+- 2026-12-19 `lineless-chibi-pastel-style` (H3) — lineless chibi pastel style — https://civitai.com/models/3063655?modelVersionId=3500168
+- 2026-12-19 `e621-r34-general-nsfw-minimax-h3` (H3) — trigger not stated — https://civitai.com/models/3064795?modelVersionId=3489209
+- 2026-12-19 `licking-sucking-balls-h3-101` (H3) — Ba11s — https://civitai.com/models/3062984?modelVersionId=3486779
+- 2026-12-19 `minimax-h3-t2v-i2v-urethralrodplay` (H3) — Urodplay — https://civitai.com/models/2939382?modelVersionId=3327686
+- 2026-12-19 `female-masturbation-helper-101-h3` (H3) — trigger not stated — https://civitai.com/models/3070193?modelVersionId=3496817
+- 2026-12-19 `blowjob-ass-up-101-h3` (H3) — trigger not stated — https://civitai.com/models/3045872?modelVersionId=3462716
+- 2026-12-19 `passint-camera-tour-minimax-h3` (H3) — passint — https://civitai.com/models/3059460?modelVersionId=3481415
+- 2026-12-19 `opsint-anime-opening-multi-shot-cuts-minimax-h3` (H3) — opsint — https://civitai.com/models/3076170?modelVersionId=3505794
 
 **Newest ingest candidates found by the weekly update (proposals only, nothing auto-downloads; max 10):**
 

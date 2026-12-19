@@ -1,14 +1,17 @@
 # Wan: NSFW acts and anatomy
 
-53 available Graydient LoRAs (52 already on Graydient, 1 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+56 available Graydient LoRAs (55 already on Graydient, 1 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
 | slug / file | trigger | strength | I2V/T2V | purpose | downloads | status | links |
 |---|---|---|---|---|---:|---|---|
 | `cumshot-wan` | `cumshot-wan` | 1 | I2V and T2V | Wan Cumshot | 117,152 | on Graydient, verified | [CivitAI](https://civitai.com/models/1350447?modelVersionId=1602715), [HF](https://huggingface.co/Octavian123/civit/blob/main/cumshot-wan.safetensors) |
+| `minimax-h3-wan2-2-i2v-a14b-futanari-transformation-futanarization-lora` | `futanari transformation happening to her and penis growing out of her`, `Futatf`, `futanari transformation`, `FutaTF` | not stated | I2V and T2V | Minimax H3 & Wan2.2 I2V A14B Futanari transformation (Futanarization) LoRA | 47,183 | on Graydient, verified | [CivitAI](https://civitai.com/models/1911812?modelVersionId=2163877), [HF](https://huggingface.co/Octavian123/civit3/blob/main/minimax-h3-wan2-2-i2v-a14b-futanari-transf-wan.safetensors) |
+| `giant-dom-il-fantasy-sex-concept` | `DraG00N`, `features a sex scene that involes humanoid character and massive dragon engaged in sexual act` | not stated | T2V | Giant Dom IL | 46,529 | on Graydient, verified | [CivitAI](https://civitai.com/models/831683?modelVersionId=1801418), [HF](https://huggingface.co/Octavian123/civit3/blob/main/giant-dom-il-fantasy-sex-concept-anima-2.safetensors) |
 | `masturbation-cumshot-for-wan-i2v-14b-v1-1-masturbation-cumshot-v1-1-e310` | `which lands on her {thighs|pelvis|stomach|face|breasts}`, `She moves her hand rapidly up and down the shaft of her penis and she ejaculates white sticky liquid from her penis` | not stated | I2V and T2V | Masturbation Cumshot for Wan I2V 14B | 33,568 | on Graydient, verified | [CivitAI](https://civitai.com/models/1368557?modelVersionId=1807318), [HF](https://huggingface.co/Octavian123/civit/blob/main/Masturbation Cumshot for Wan I2V 14B - v1.1 - masturbation_cumshot_v1.1_e310.safetensors) |
 | `sh00tz-high-wan` | `sh00tz`, `sh00t`, `c0hf` | 0.9–1.0 | I2V | sh00tz : series of cumshots | 32,531 | on Graydient, verified | [CivitAI](https://civitai.com/models/2429545?modelVersionId=2731730), [HF](https://huggingface.co/Octavian123/civit/blob/main/sh00tz-high-wan.safetensors) |
+| `wan-2-2-x-ray-nsfw-anime-i2v-t2v` | `an X-ray image depicts the penis thrusting and ejaculating inside the girl’s vagina, with semen filling her uterus.`, `画面中是阴茎在女孩阴道中抽插后射精的X-ray图，精液充满了女孩的子宫。`, `An x-ray view of the man thrusting his penis in the girl's vagina is shown in the screen.`, `画面中是男人阴茎在女孩阴道中抽插的x-ray图。` | 1.0; 0.5 | I2V and T2V | Wan 2.2  X-ray NSFW [Anime] --I2V,T2V | 31,934 | on Graydient, verified | [CivitAI](https://civitai.com/models/2079276?modelVersionId=2631919), [HF](https://huggingface.co/Octavian123/civit3/blob/main/wan-2-2-x-ray-nsfw-anime-i2v-t2v-wan-2.safetensors) |
 | `futa-masturbation-cumshot-i2v-mh3-ltx-wan` | — | not stated | I2V and T2V | Futa-Masturbation Cumshot - I2V [MH3/LTX/WAN] | 29,559 | on Graydient, verified | [CivitAI](https://civitai.com/models/2011853?modelVersionId=2368269), [HF](https://huggingface.co/Octavian123/civit2/blob/main/futa-masturbation-cumshot-i2v-mh3-ltx-wan.safetensors) |
 | `facial-cumshots-wan` | `A woman is receiving a load of cum on her face`, `wmgtnfcl, A woman is getting cum on her face from a man's penis.`, `A woman is receiving a load of cum on her face, a man holding his penis in his hand and stroking it ejaculates cum or white semen into the woman's face.`, `wmgtnfcl, A woman is getting cum on her face from a man's penis. ` | not stated | T2V | Facial Cumshots | 28,218 | on Graydient, verified | [CivitAI](https://civitai.com/models/1436911?modelVersionId=1624240), [HF](https://huggingface.co/Octavian123/civit/blob/main/facial-cumshots-wan.safetensors) |
 | `wan2-2-i2v-tentacled-v2-1-high-tawslora` | `Wan2.2 I2V Tentacled v2.1 High tawsLora`, `tentaclesex`, `Tentaclesex` | not stated | I2V and T2V | Tentacled - Wan2.2-14B | 22,149 | on Graydient, verified | [CivitAI](https://civitai.com/models/1853189?modelVersionId=2543800), [HF](https://huggingface.co/Octavian123/civit2/blob/main/wan2-2-i2v-tentacled-v2-1-high-tawslora.safetensors) |
@@ -119,6 +122,15 @@ Example prompt (from the images API, page, or sidecar; never invented):
 Compatibility: mode: I2V; Wan high-noise file present; pair with the matching low-noise LoRA on 2.2 14B; Wan 2.2 14B; 2.1 cross-use is not guaranteed; speed/distill LoRA — use on the few-step / turbo graph; do not treat as a style LoRA on a full-step pass; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
 
 Source: [CivitAI](https://civitai.com/models/2429545?modelVersionId=2731730), [HF](https://huggingface.co/Octavian123/civit/blob/main/sh00tz-high-wan.safetensors)
+
+### `X-ray_creampie_high.safetensors`
+
+**Wan 2.2  X-ray NSFW [Anime] --I2V,T2V**
+- base `Wan Video 2.2 I2V-A14B` · I2V and T2V · strength (stated): 1.0; 0.5 · triggers: `an X-ray image depicts the penis thrusting and ejaculating inside the girl’s vagina, with semen filling her uterus.`, `画面中是阴茎在女孩阴道中抽插后射精的X-ray图，精液充满了女孩的子宫。`, `An x-ray view of the man thrusting his penis in the girl's vagina is shown in the screen.`, `画面中是男人阴茎在女孩阴道中抽插的x-ray图。` · on Graydient
+
+Compatibility: mode: I2V and T2V; Wan 2.2: use the matching HIGH + LOW pair on the matching samplers; Wan 2.2 14B; 2.1 cross-use is not guaranteed; speed/distill LoRA — use on the few-step / turbo graph; do not treat as a style LoRA on a full-step pass; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
+
+Source: [CivitAI](https://civitai.com/models/2079276?modelVersionId=2631919), [HF](https://huggingface.co/Octavian123/civit3/blob/main/wan-2-2-x-ray-nsfw-anime-i2v-t2v-wan-2.safetensors)
 
 ### `facial-cumshots-wan.safetensors`
 
@@ -750,24 +762,4 @@ Source: [CivitAI](https://civitai.com/models/2550409?modelVersionId=2866173), [H
 Compatibility: mode: T2V; Wan 2.1 LoRA; do not assume it works on 2.2 high/low graphs; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
 
 Source: [CivitAI](https://civitai.com/models/1808772?modelVersionId=2046929), [HF](https://huggingface.co/Octavian123/civit2/blob/main/wanfutaonfuta.safetensors)
-
-### `AnimalEarSex_L_Wan2-2_i2v_A14B.safetensors`
-
-**Furry Ear Fuck (WAN2.2 I2V 14B) Animal Ear Sex \| ケモ耳姦**
-- base `Wan Video 2.2 I2V-A14B` · I2V · strength: not stated · triggers: `Two boys with erect penises appear from the left and right. The two boys place their penises against the holes of her animal ears. Two boys insert their penises into her animal ears. She trembles violently with pleasure. She rolls her eyes, tears streaming down her face.` · on Graydient
-
-Example prompt (from the images API, page, or sidecar; never invented):
-
-
-```
-`Two boys with erect penises appear from the left and right.
-The two boys place their penises against the holes of her animal ears.
-Two boys insert their penises into her animal ears.
-She trembles violently with pleasure.
-She rolls her eyes, tears streaming down her face.`
-```
-
-Compatibility: mode: I2V; Wan 2.2 14B; 2.1 cross-use is not guaranteed; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
-
-Source: [CivitAI](https://civitai.com/models/2554768?modelVersionId=2871191), [HF](https://huggingface.co/Octavian123/civit2/blob/main/furry-ear-fuck-wan2-2-i2v-14b-animal-ear-s-wan-2.safetensors)
 

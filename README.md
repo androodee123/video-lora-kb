@@ -6,16 +6,16 @@ Public CivitAI / Hugging Face video LoRAs that are not yet in this set live in [
 
 **Out of scope** (image LoRAs, checkpoints, finetunes, merges, full base-model repos, pure workflows, ControlNets that are not LoRAs, VAEs, text encoders, GGUF/quantised full models, and non-video families such as Hunyuan) are not in `data/loras.jsonl`. Installed RAID files that fail this test are in [`data/excluded.jsonl`](data/excluded.jsonl) with a reason. See [`data/accessibility_report.md`](data/accessibility_report.md) for the last accessibility filter.
 
-Research compiled **14 Dec 2026, 08:09 Africa/Johannesburg (SAST)**. Many entries are adult NSFW and are documented factually. This repo stores **metadata only** — no weights. `scripts/harvest.py`, `scripts/check_new.py`, and `scripts/filter_accessible.py` must never download or ingest LoRA files.
+Research compiled **19 Dec 2026, 09:15 Africa/Johannesburg (SAST)**. Many entries are adult NSFW and are documented factually. This repo stores **metadata only** — no weights. `scripts/harvest.py`, `scripts/check_new.py`, and `scripts/filter_accessible.py` must never download or ingest LoRA files.
 
 ## Counts
 
 | Family | On Graydient | To add to Graydient | Available total | Candidates |
 |---|---:|---:|---:|---:|
-| MiniMax H3 | 281 | 0 | 281 | 1192 |
-| Wan (2.1 / 2.2) | 80 | 13 | 93 | 2666 |
-| LTX-2 / 2.3 / 2.5 | 42 | 3 | 45 | 761 |
-| **Total** | **403** | **16** | **419** | **4619** |
+| MiniMax H3 | 301 | 0 | 301 | 1172 |
+| Wan (2.1 / 2.2) | 85 | 13 | 98 | 2661 |
+| LTX-2 / 2.3 / 2.5 | 43 | 3 | 46 | 760 |
+| **Total** | **429** | **16** | **445** | **4593** |
 
 Recommend a LoRA that is already on Graydient first. If the pick is labelled *to add to Graydient*, ingest it before using it in the concept browser (not auto-downloaded). RAID-only files with no public URL need a local upload. Suggest ingest of a public candidate when the category or goal has no available option, or when a candidate is clearly stronger (at least 2,000 downloads and at least 2× the top available download count in that category) or is an official utility pack with no available equivalent. The full rule is in [`SKILL.md`](SKILL.md).
 
@@ -23,18 +23,18 @@ Recommend a LoRA that is already on Graydient first. If the pick is labelled *to
 
 | Category | H3 available (on Graydient / to add) | Wan available (on Graydient / to add) | LTX available (on Graydient / to add) |
 |---|---:|---:|---:|
-| Motion | 15 (15/0) | 4 (4/0) | 4 (4/0) |
-| Camera | 12 (12/0) | 13 (13/0) | 5 (5/0) |
+| Motion | 16 (16/0) | 5 (5/0) | 4 (4/0) |
+| Camera | 15 (15/0) | 13 (13/0) | 6 (6/0) |
 | Audio / voice | 3 (3/0) | 0 (0/0) | 1 (1/0) |
-| Style | 50 (50/0) | 1 (1/0) | 11 (11/0) |
-| Enhancement / quality / speed | 154 (154/0) | 45 (32/13) | 17 (16/1) |
-| Identity / character | 27 (27/0) | 2 (2/0) | 2 (2/0) |
+| Style | 56 (56/0) | 1 (1/0) | 11 (11/0) |
+| Enhancement / quality / speed | 160 (160/0) | 46 (33/13) | 17 (16/1) |
+| Identity / character | 27 (27/0) | 4 (4/0) | 2 (2/0) |
 | Effects / VFX | 9 (9/0) | 0 (0/0) | 2 (2/0) |
 | Transitions | 2 (2/0) | 0 (0/0) | 0 (0/0) |
 | Lighting | 1 (1/0) | 0 (0/0) | 0 (0/0) |
 | Physics / cloth / hair | 14 (14/0) | 1 (1/0) | 0 (0/0) |
-| NSFW acts and anatomy | 114 (114/0) | 53 (52/1) | 22 (20/2) |
-| Anime / 2D | 17 (17/0) | 1 (1/0) | 5 (5/0) |
+| NSFW acts and anatomy | 122 (122/0) | 56 (55/1) | 23 (21/2) |
+| Anime / 2D | 20 (20/0) | 4 (4/0) | 5 (5/0) |
 | Realism | 12 (12/0) | 0 (0/0) | 1 (1/0) |
 | Character consistency | 0 (0/0) | 0 (0/0) | 0 (0/0) |
 | Object control | 1 (1/0) | 0 (0/0) | 0 (0/0) |
@@ -43,7 +43,7 @@ Recommend a LoRA that is already on Graydient first. If the pick is labelled *to
 
 A LoRA may appear in more than one category.
 
-Of 419 rows: **259** (61.8%) have at least one recorded trigger, **57** (13.6%) have a stated strength, **111** (26.5%) have at least one example prompt (images API or page text). **2** rows are flagged `low_signal`. Missing fields are recorded as `not stated` / empty — never invented.
+Of 445 rows: **278** (62.5%) have at least one recorded trigger, **61** (13.7%) have a stated strength, **116** (26.1%) have at least one example prompt (images API or page text). **2** rows are flagged `low_signal`. Missing fields are recorded as `not stated` / empty — never invented.
 
 **Updating:** run `bash scripts/update.sh` (see [`UPDATING.md`](UPDATING.md)). It rematches Graydient availability, pulls new CivitAI LoRAs, rebuilds the catalog and pushes.
 

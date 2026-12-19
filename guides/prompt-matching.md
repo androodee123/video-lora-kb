@@ -1,6 +1,6 @@
 # Prompt → LoRA matching (worked examples)
 
-Generated 2026-11-18 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
+Generated 2026-12-19 by `scripts/matcher_examples.py` from `data/semantic_catalog.jsonl` (real slugs; rerun after the weekly update). Reproduce any example with the command shown.
 
 Read each pick's *why* before adding it: the matcher ranks by shared words and semantic tags, not by looking at images. Triggers are copied from the source; an empty trigger means the LoRA is registered on Graydient by slug only. Weights marked *default* are workflow defaults, not source-stated values.
 
@@ -16,12 +16,12 @@ Prompt reads as: subject: woman; expression: pleasure; object: phone, camera; po
 |---:|---|---|---|---|---|
 | 1 | `<simply-sybian-bouncing-edition-h3:0.8>` | detail | words: bouncing, riding; pose/action/camera: cowgirl; video motion: bouncing, riding motion | riding a Sybian | 0.8 (default) |
 | 2 | `<friend-s-pov-minimax-h3:0.8>` | style | words: camera, pov; object/prop: phone, camera; pose/action/camera: pov | celsint | 0.8 (default) |
-| 3 | `<pov-fisheye-immersive-sexy-chasing-track-h-h3:0.8>` | concept | words: camera, pov; object/prop: camera; pose/action/camera: pov | — (slug only) | 0.8 (default) |
+| 3 | `<cxy-pov-kiss-h3:0.8>` | style | words: camera, pov; object/prop: camera; pose/action/camera: pov | pov kiss | 0.8 (default) |
 | 4 | `<bouncing-boobs-ltx-wan-h3:0.8>` | detail | words: bouncing; subject/character: woman; anatomy: breasts | her breast is bouncing up and down, her breast is bouncing from left to right | 0.8 (default) |
 | 5 | `<sagging-breasts-h3:1.0>` | detail | words: breasts; anatomy: breasts, huge breasts | sagging breasts, breasts apart | 1.0 (source) |
 | 6 | `<pornmaster-mmh3-fast-motion-slider-h3:0.8>` | utility | words: slow | the person moves at fast speed, performing the action quickly and energetically. fast motion., the person moves at slow speed | 0.8 (default) |
 
-Stacking notes: Realism and anime/comic style LoRAs rarely agree: choose one lane. Speed/slider LoRAs: speed ones only on the matching turbo/few-step workflow; sliders are signed (negative weight reverses). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
+Stacking notes: Two or more style LoRAs fight each other: keep one, or halve both weights. Realism and anime/comic style LoRAs rarely agree: choose one lane. Speed/slider LoRAs: speed ones only on the matching turbo/few-step workflow; sliders are signed (negative weight reverses). Large stack: add LoRAs one at a time and keep helpers at 0.2–0.5.
 
 ## Dance with camera orbit (Wan 2.2)
 

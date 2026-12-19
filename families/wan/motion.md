@@ -1,6 +1,6 @@
 # Wan: Motion
 
-4 available Graydient LoRAs (4 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+5 available Graydient LoRAs (5 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -10,6 +10,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `wanfutaonfuta` | `WanFutaonFuta`, `futa on futa` | not stated | T2V | Wan Futa on Futa - Penis Motion Modifier | 1,498 | on Graydient, verified | [CivitAI](https://civitai.com/models/1808772?modelVersionId=2046929), [HF](https://huggingface.co/Octavian123/civit2/blob/main/wanfutaonfuta.safetensors) |
 | `wan-2-2-i2v-gay-anal-motion` | `gayanal` | not stated | I2V | Wan 2.2 I2V - Gay Anal (motion) | 1,006 | on Graydient, verified | [CivitAI](https://civitai.com/models/2889631?modelVersionId=3279268), [HF](https://huggingface.co/Octavian123/civit/blob/main/Wan 2.2 I2V - Gay Anal motion - High - wan22_i2v_gayanal_motion_v4_high_noise.safetensors) |
 | `wan-2-2-i2v-gay-riding-motion-anal-wan` | `gayriding` | not stated | I2V | Wan 2.2 I2V - Gay Riding (motion) (anal) | 601 | on Graydient, verified | [CivitAI](https://civitai.com/models/2920136?modelVersionId=3303864), [HF](https://huggingface.co/Octavian123/civit/blob/main/wan-2-2-i2v-gay-riding-motion-anal-wan.safetensors) |
+| `sint-sprite-motion-game-sprite-animation-cycles-wan-2-2-i2v` | `sintsprite` | 0.6 | I2V | Sint Sprite Motion · Game Sprite Animation Cycles - Wan 2.2 I2V | 4 | on Graydient, verified | [CivitAI](https://civitai.com/models/3078912?modelVersionId=3509837), [HF](https://huggingface.co/Octavian123/civit3/blob/main/sint-sprite-motion-game-sprite-animation-c-wan-2.safetensors) |
 
 ## Suggest ingest
 
@@ -56,4 +57,13 @@ Source: [CivitAI](https://civitai.com/models/1808772?modelVersionId=2046929), [H
 Compatibility: mode: I2V; Wan 2.2: use the matching HIGH + LOW pair on the matching samplers; Wan 2.2 14B; 2.1 cross-use is not guaranteed; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
 
 Source: [CivitAI](https://civitai.com/models/2920136?modelVersionId=3303864), [HF](https://huggingface.co/Octavian123/civit/blob/main/wan-2-2-i2v-gay-riding-motion-anal-wan.safetensors)
+
+### `sint-sprite-motion-wan22-low-noise-v1.safetensors`
+
+**Sint Sprite Motion · Game Sprite Animation Cycles - Wan 2.2 I2V**
+- base `Wan Video 2.2 I2V-A14B` · I2V · strength (stated): 0.6 · triggers: `sintsprite` · on Graydient
+
+Compatibility: mode: I2V; Wan 2.2: use the matching HIGH + LOW pair on the matching samplers; Wan 2.2 14B; 2.1 cross-use is not guaranteed; speed/distill LoRA — use on the few-step / turbo graph; do not treat as a style LoRA on a full-step pass; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
+
+Source: [CivitAI](https://civitai.com/models/3078912?modelVersionId=3509837), [HF](https://huggingface.co/Octavian123/civit3/blob/main/sint-sprite-motion-game-sprite-animation-c-wan-2.safetensors)
 

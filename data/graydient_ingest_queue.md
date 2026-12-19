@@ -1,6 +1,6 @@
 # Graydient ingest queue
 
-Generated 13 Nov 2026, 22:56 Africa/Johannesburg (SAST). These **16** LoRAs are on the AIOps RAID (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`, snapshot 13 Nov 2026) but do not have a matching file in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private`. They stay in the available set (`data/loras.jsonl`) with `graydient_status` = **to add to Graydient (no public source; needs local upload)** when there is no public CivitAI/HF URL. They need a local RAID upload into the Graydient concept browser — ingest.py cannot fetch them from a URL. Nothing here is auto-downloaded.
+Generated 19 Dec 2026, 09:14 Africa/Johannesburg (SAST). These **16** LoRAs are on the AIOps RAID (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`, snapshot 13 Nov 2026) but do not have a matching file in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private`. They stay in the available set (`data/loras.jsonl`) with `graydient_status` = **to add to Graydient (no public source; needs local upload)** when there is no public CivitAI/HF URL. They need a local RAID upload into the Graydient concept browser — ingest.py cannot fetch them from a URL. Nothing here is auto-downloaded.
 
 Total: **16** (H3 0, Wan 13, LTX 3). No public source URL: 16.
 
