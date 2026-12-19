@@ -3,7 +3,7 @@
 
   bash scripts/update.sh [--dry-run] [--no-civitai] [--max-minutes 30] [--pages 3] [--allow-dirty] [--no-push]
 
-Steps: pull -> add new CivitAI video LoRAs as candidates -> re-list Graydient HF sources (civit, civit2, private)
+Steps: pull -> add new CivitAI video LoRAs as candidates -> re-list Graydient HF sources (civit, civit2, civit3, civit4, private)
 and rematch (candidates that are now on Graydient move to available) -> rebuild families/README/SKILL auto block/
 accessibility report/ingest queue/export pack -> proposals + CHANGELOG -> secret scan -> commit + push only if
 something changed -> print ONE machine-readable JSON line as the last stdout line.
@@ -106,7 +106,7 @@ def run(a, clock, summary, today):
                 summary["civitai_seen"] = j["seen"]; summary["civitai_new_candidates"] = j["new_candidates"]; summary["civitai_excluded_minor_or_nonvideo"] = j["excluded"]
             else:
                 summary["warnings"].append("civitai step failed: " + (r.stderr or "")[-200:])
-    with clock.step("rematch Graydient HF sources (civit, civit2, private)"):
+    with clock.step("rematch Graydient HF sources (civit, civit2, civit3, civit4, private)"):
         r = U.sh([PY, "scripts/filter_accessible.py", "--refresh-hf"], ROOT, check=False)
         if r.returncode != 0:
             raise SystemExit("filter_accessible failed: " + (r.stderr or "")[-300:])

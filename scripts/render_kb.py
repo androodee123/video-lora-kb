@@ -202,7 +202,7 @@ def render_families(recs, rich_by_key, candidates=None):
                     f"{len(rows)} available Graydient LoRAs ({gd_n} already on Graydient, "
                     f"{to_add_n} still to add to Graydient). "
                     "Everything in this table is part of the Graydient set: files already in "
-                    "`Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private` are listed first; "
+                    "`Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; "
                     "RAID files that still need ingest are labelled *to add to Graydient* "
                     "(or *to add to Graydient (no public source; needs local upload)* when there is no public URL) "
                     "and must be ingested before they appear in the concept browser. There is no AIOps-only category. "
@@ -327,7 +327,7 @@ def render_readme(recs, c, written, cand_n=0):
         return "\n".join(lines)
     return f"""# Video LoRA knowledge base
 
-Private catalog of **available Graydient video LoRAs** for MiniMax H3, Wan (2.1 including 1.3B T2V, 2.2 14B high/low and 5B TI2V), and LTX (LTXV, LTX-2, 2.3, 2.5). Every row in `data/loras.jsonl` is a Graydient LoRA. `graydient_status` is **on Graydient** when a matching weight is already in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private`, or **to add to Graydient** (including **to add to Graydient (no public source; needs local upload)**) when the file is on the 13 Nov 2026 RAID snapshot (`/Volumes/RAID/Lora/{{H3,Wan,LTX2}}`, `aiops=true`) and still needs ingest before it appears in the concept browser. There is no “AIOps only” category — anything on the RAID must be added to Graydient.
+Private catalog of **available Graydient video LoRAs** for MiniMax H3, Wan (2.1 including 1.3B T2V, 2.2 14B high/low and 5B TI2V), and LTX (LTXV, LTX-2, 2.3, 2.5). Every row in `data/loras.jsonl` is a Graydient LoRA. `graydient_status` is **on Graydient** when a matching weight is already in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private`, or **to add to Graydient** (including **to add to Graydient (no public source; needs local upload)**) when the file is on the 13 Nov 2026 RAID snapshot (`/Volumes/RAID/Lora/{{H3,Wan,LTX2}}`, `aiops=true`) and still needs ingest before it appears in the concept browser. There is no “AIOps only” category — anything on the RAID must be added to Graydient.
 
 Public CivitAI / Hugging Face video LoRAs that are not yet in this set live in [`data/candidates.jsonl`](data/candidates.jsonl) with an `ingest_priority` score. They are suggested for ingest when they fill a gap or clearly outrank what is already available — never auto-downloaded. The RAID files that still need ingest are listed in [`data/graydient_ingest_queue.md`](data/graydient_ingest_queue.md).
 
@@ -413,7 +413,7 @@ python3 scripts/harvest.py --hf-cards                      # README/model cards 
 python3 scripts/harvest.py --enrich --enrich-images        # full /models/{{id}} + example-prompt images API
 python3 scripts/harvest.py --full-sorts --bases 'Wan Video 1.3B t2v'
 python3 scripts/build_kb.py
-python3 scripts/filter_accessible.py    # rematch civit + civit2 + private; available set (on Graydient or to add); rest -> data/candidates.jsonl
+python3 scripts/filter_accessible.py    # rematch civit + civit2 + civit3 + civit4 + private; available set (on Graydient or to add); rest -> data/candidates.jsonl
 python3 scripts/render_kb.py
 python3 scripts/export_pack.py
 ```
@@ -422,7 +422,7 @@ Raw API dumps live in `data/raw/` and are gitignored (tens of megabytes). See `d
 
 ## Sources
 
-- Hugging Face `Octavian123/civit`, `Octavian123/civit2`, and `Octavian123/private` file listings (Graydient access). Metadata only — weights are never downloaded by these scripts.
+- Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, and `Octavian123/private` file listings (Graydient access). Metadata only — weights are never downloaded by these scripts.
 - AIOps RAID inventory and sidecars (`/Volumes/RAID/Lora/{{H3,Wan,LTX2}}`, snapshot 13 Nov 2026).
 - CivitAI public API, metadata only (every confirmed baseModel paged with Newest, Most Downloaded, and Highest Rated, including `period=AllTime`; keyword queries; full `/api/v1/models/{{id}}` descriptions and `/api/v1/images` example prompts when the public API returns `meta.prompt`).
 - Hugging Face Hub search (author lists plus `models?search=` / pipeline tags for Wan-AI / Wan2.1 / Wan2.2, Lightricks / LTX, MiniMax, lightx2v, alibaba-pai, and related community packs).

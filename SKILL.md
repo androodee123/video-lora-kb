@@ -2,7 +2,7 @@
 
 Comprehensive goal→LoRA chooser for MiniMax H3, Wan 2.1 / 2.2 (14B high/low and 5B TI2V), and LTX-2 / 2.3 / 2.5. Adult NSFW LoRAs are in scope — describe them factually.
 
-**Recommend available Graydient LoRAs first.** Every LoRA in this skill's available set is a Graydient LoRA. Recipes label each pick **on Graydient** (a matching file already in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private`) or **to add to Graydient (no public source; needs local upload)** (the file is on the 13 Nov 2026 RAID snapshot at `/Volumes/RAID/Lora/{H3,Wan,LTX2}` and has no public CivitAI/HF URL, so it needs a local RAID upload before it appears in the concept browser). There is no “AIOps only” category.
+**Recommend available Graydient LoRAs first.** Every LoRA in this skill's available set is a Graydient LoRA. Recipes label each pick **on Graydient** (a matching file already in Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private`) or **to add to Graydient (no public source; needs local upload)** (the file is on the 13 Nov 2026 RAID snapshot at `/Volumes/RAID/Lora/{H3,Wan,LTX2}` and has no public CivitAI/HF URL, so it needs a local RAID upload before it appears in the concept browser). There is no “AIOps only” category.
 
 **Suggest ingest when it is useful**, never automatically. A *Suggest ingest* line means: this LoRA is not in the available Graydient set yet; if you want it, download it and ingest it with the civit-to-graydient pipeline. Nothing in this skill downloads or ingests weights.
 

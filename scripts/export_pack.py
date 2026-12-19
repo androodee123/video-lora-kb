@@ -62,7 +62,7 @@ INTRO = """\
 
 Comprehensive goal→LoRA chooser for MiniMax H3, Wan 2.1 / 2.2 (14B high/low and 5B TI2V), and LTX-2 / 2.3 / 2.5. Prefer **available** Graydient LoRAs (already on Graydient, or *to add to Graydient* after civit-to-graydient ingest) when they cover the goal. Where a high-value candidate is not yet available, add a clearly labelled Suggest ingest line; never auto-download. Adult NSFW LoRAs are in scope — describe them factually.
 
-This is a standalone, prompt-ready export of the private `video-lora-kb` knowledge base (390 video LoRAs; RAID snapshot 13 Nov 2026; Graydient source: Octavian123/civit, civit2, and private). It stores **metadata only** — no weights.
+This is a standalone, prompt-ready export of the private `video-lora-kb` knowledge base (390 video LoRAs; RAID snapshot 13 Nov 2026; Graydient source: Octavian123/civit, civit2, civit3, civit4, and private). It stores **metadata only** — no weights.
 
 **Never invent a trigger or a strength.** If the catalog says a strength is blank / `not stated`, or a trigger cell is empty, say so and tune on a short test clip. A general H3 starting range of 0.6–0.9 is only a rule of thumb, not per-file data.
 

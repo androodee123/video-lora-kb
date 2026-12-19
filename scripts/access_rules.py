@@ -3,7 +3,7 @@
 The available set is Graydient LoRAs: every row in data/loras.jsonl.
 graydient_status is either:
   - "on Graydient" — a matching file is in Hugging Face Octavian123/civit,
-    Octavian123/civit2, or Octavian123/private
+    Octavian123/civit2, Octavian123/civit3, Octavian123/civit4, or Octavian123/private
   - "to add to Graydient" — the LoRA is on the AIOps RAID and must be ingested
     into Graydient (civit-to-graydient) before it can be used in the concept
     browser
@@ -46,8 +46,8 @@ TO_ADD = "to add to Graydient"
 TO_ADD_NO_SOURCE = "to add to Graydient (no public source; needs local upload)"
 
 # Graydient concept weights live in these Hugging Face repos (metadata only).
-HF_REPOS = ("Octavian123/civit", "Octavian123/civit2", "Octavian123/private")
-HF_REPO_PREF = ("Octavian123/civit2", "Octavian123/civit", "Octavian123/private")
+HF_REPOS = ("Octavian123/civit", "Octavian123/civit2", "Octavian123/civit3", "Octavian123/civit4", "Octavian123/private")
+HF_REPO_PREF = ("Octavian123/civit4", "Octavian123/civit3", "Octavian123/civit2", "Octavian123/civit", "Octavian123/private")
 
 
 def is_on_graydient(row: dict) -> bool:

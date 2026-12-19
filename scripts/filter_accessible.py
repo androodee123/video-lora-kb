@@ -4,6 +4,7 @@
 A LoRA is on Graydient when a matching weight file exists in any of:
   - Hugging Face Octavian123/civit
   - Hugging Face Octavian123/civit2 (newer ingests)
+  - Hugging Face Octavian123/civit3 and Octavian123/civit4 (newer ingests)
   - Hugging Face Octavian123/private (included when listable)
 
 aiops/installed remains a secondary flag from the 13 Nov 2026 RAID snapshot
@@ -577,7 +578,7 @@ def write_ingest_queue(rows: list[dict], now: str) -> None:
         "",
         f"Generated {now}. These **{len(queue)}** LoRAs are on the AIOps RAID "
         f"(`/Volumes/RAID/Lora/{{H3,Wan,LTX2}}`, snapshot 13 Nov 2026) but do not have a matching file in "
-        f"Hugging Face `Octavian123/civit`, `Octavian123/civit2`, or `Octavian123/private`. "
+        f"Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private`. "
         f"They stay in the available set (`data/loras.jsonl`) with `graydient_status` = "
         f"**to add to Graydient (no public source; needs local upload)** when there is no public CivitAI/HF URL. "
         "They need a local RAID upload into the Graydient concept browser — ingest.py cannot fetch them from a URL. "
@@ -668,7 +669,7 @@ def render_report(
         "",
         f"Universe rematched (available + candidates, after dropping Finder duplicates): **{rows_before}**. "
         f"After filter: **{len(acc)}** available, **{len(cand)}** ingest candidates. "
-        f"Candidates newly promoted to available because they matched civit / civit2 / private: **{promoted}**. "
+        f"Candidates newly promoted to available because they matched civit / civit2 / civit3 / civit4 / private: **{promoted}**. "
         f"Unmatched HF video files auto-added: **{len(unmatched)}** (default is none).",
         "",
         "## Counts",
@@ -753,7 +754,7 @@ def render_report(
 
 def main():
     ap = argparse.ArgumentParser(description="Filter catalog to Graydient-accessible video LoRAs.")
-    ap.add_argument("--refresh-hf", action="store_true", help="re-list civit, civit2, and private instead of using the cache")
+    ap.add_argument("--refresh-hf", action="store_true", help="re-list civit, civit2, civit3, civit4, and private instead of using the cache")
     ap.add_argument("--add-unmatched", action="store_true", help="also add unmatched HF video files as new available rows")
     args = ap.parse_args()
 
@@ -848,7 +849,7 @@ def main():
     )
     doubts.append(
         "Official Hugging Face packs (lightx2v, Lightricks IC-LoRAs, etc.) stay in candidates.jsonl unless the "
-        "same weights were also uploaded to Octavian123/civit, Octavian123/civit2, or Octavian123/private, "
+        "same weights were also uploaded to Octavian123/civit, Octavian123/civit2, Octavian123/civit3, Octavian123/civit4, or Octavian123/private, "
         "or are on the RAID. They are scored high for ingest because they fill utility gaps, but they are not "
         "treated as already accessible."
     )
