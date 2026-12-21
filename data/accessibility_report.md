@@ -1,19 +1,19 @@
 # Accessibility report
 
-Generated 19 Dec 2026, 09:14 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, `Octavian123/private` (32996 combined paths, 31695 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10554 paths, `Octavian123/civit3` 10120 paths, `Octavian123/civit4` 585 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
+Generated 21 Dec 2026, 08:10 Africa/Johannesburg (SAST). Source of Graydient access: Hugging Face `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, `Octavian123/private` (34657 combined paths, 33262 weight files, listed via the Hub API — no weights downloaded). Per-repo path counts: `Octavian123/civit` 11206 paths, `Octavian123/civit2` 10554 paths, `Octavian123/civit3` 10120 paths, `Octavian123/civit4` 2246 paths, `Octavian123/private` 531 paths. Source of RAID presence: `installed=true` / `aiops=true` rows from the 13 Nov 2026 snapshot (`/Volumes/RAID/Lora/{H3,Wan,LTX2}`).
 
-Universe rematched (available + candidates, after dropping Finder duplicates): **5038**. After filter: **445** available, **4593** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / civit3 / civit4 / private: **26**. Unmatched HF video files auto-added: **0** (default is none).
+Universe rematched (available + candidates, after dropping Finder duplicates): **5104**. After filter: **453** available, **4651** ingest candidates. Candidates newly promoted to available because they matched civit / civit2 / civit3 / civit4 / private: **8**. Unmatched HF video files auto-added: **0** (default is none).
 
 ## Counts
 
 | Family | on Graydient | still to add | available | candidates |
 |---|---:|---:|---:|---:|
-| MiniMax H3 | 301 | 0 | 301 | 1172 |
-| Wan | 85 | 13 | 98 | 2661 |
-| LTX | 43 | 3 | 46 | 760 |
-| **Total** | 429 | 16 | 445 | 4593 |
+| MiniMax H3 | 305 | 0 | 305 | 1228 |
+| Wan | 88 | 13 | 101 | 2661 |
+| LTX | 44 | 3 | 47 | 762 |
+| **Total** | 437 | 16 | 453 | 4651 |
 
-HF weight files reviewed: **31695**. HF weight files matched to a catalog or candidate row: **484**.
+HF weight files reviewed: **33262**. HF weight files matched to a catalog or candidate row: **501**.
 
 ## Still to add to Graydient
 

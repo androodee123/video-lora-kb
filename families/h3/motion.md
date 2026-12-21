@@ -1,6 +1,6 @@
 # H3: Motion
 
-16 available Graydient LoRAs (16 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+17 available Graydient LoRAs (17 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -20,6 +20,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `hip-grinding-h3` | `her hips grinding` | not stated | I2V | Hip Grinding - H3 | 1,784 | on Graydient, verified | [CivitAI](https://civitai.com/models/3060078?modelVersionId=3482336), [HF](https://huggingface.co/Octavian123/civit3/blob/main/hip-grinding-h3.safetensors) |
 | `throat-fingering-motion-minimax-h3-ref2va-h3` | `h4ndm0uth` | not stated | I2V | Throat Fingering Motion LoRA - MiniMax H3 Ref2VA | 1,595 | on Graydient, verified | [CivitAI](https://civitai.com/models/3007391?modelVersionId=3412422), [HF](https://huggingface.co/Octavian123/civit/blob/main/throat-fingering-motion-minimax-h3-ref2va-h3.safetensors) |
 | `crash-zoom-minimax-h3` | `crash_zm` | not stated | not stated | Crash Zoom | 1,526 | on Graydient, verified | [CivitAI](https://civitai.com/models/2912041?modelVersionId=3294020), [HF](https://huggingface.co/Octavian123/civit/blob/main/crash-zoom-minimax-h3.safetensors) |
+| `cum-pov-pov-climax-motion-concept-minimax-h3` | `cum POV motion` | not stated | not stated | Cum-POV · POV Climax Motion Concept (MiniMax H3) | 350 | on Graydient, verified | [CivitAI](https://civitai.com/models/3085428?modelVersionId=3519886), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cum-pov-pov-climax-motion-concept-minimax-h3.safetensors) |
 | `minimax-h3-t2v-i2v-gpovxxx-h3` | `minimax h3 t2v i2v gpovxxx h3` | not stated | I2V and T2V | Minimax-H3-T2V_I2V-GPovxxx | 207 | on Graydient, verified | [CivitAI](https://civitai.com/models/2893972?modelVersionId=3272198), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-t2v-i2v-gpovxxx-h3.safetensors) |
 | `jiggle-tit-physics-h3` | — | not stated | not stated | jiggle tit physics | — | on Graydient, unverified | [HF](https://huggingface.co/Octavian123/civit/blob/main/jiggle-tit-physics-h3.safetensors) |
 

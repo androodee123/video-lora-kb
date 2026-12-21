@@ -1,6 +1,6 @@
 # H3: Camera
 
-15 available Graydient LoRAs (15 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+17 available Graydient LoRAs (17 already on Graydient, 0 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -14,9 +14,11 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `mmh3-locked-stabilization-camera-locked-to-h3` | `the camera is centred on`, `lockstab` | 1 | not stated | MMH3 - Locked Stabilization (Camera locked to target) | 2,806 | on Graydient, verified | [CivitAI](https://civitai.com/models/2975645?modelVersionId=3372549), [HF](https://huggingface.co/Octavian123/civit/blob/main/mmh3-locked-stabilization-camera-locked-to-h3.safetensors) |
 | `crash-zoom-minimax-h3` | `crash_zm` | not stated | not stated | Crash Zoom | 1,526 | on Graydient, verified | [CivitAI](https://civitai.com/models/2912041?modelVersionId=3294020), [HF](https://huggingface.co/Octavian123/civit/blob/main/crash-zoom-minimax-h3.safetensors) |
 | `minimax-h3-orb360-cardspin-h3` | `ORB360_CARDSPIN`, `ORB360_CW` | 1.0 | I2V | MiniMax-H3 ORB360 CardSpin | 1,440 | on Graydient, verified | [CivitAI](https://civitai.com/models/2969628?modelVersionId=3370581), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-orb360-cardspin-h3.safetensors) |
+| `h3spoon-pov-spooning-side-view-sex` | `POV spooning sex, POV of spooning from behind while lying down together` | 0.9 | I2V and T2V | H3Spoon - POV Spooning - Side View Sex | 1,392 | on Graydient, verified | [CivitAI](https://civitai.com/models/3086643?modelVersionId=3521729), [HF](https://huggingface.co/Octavian123/civit4/blob/main/h3spoon-pov-spooning-side-view-sex-h3.safetensors) |
 | `cxy-pov-kiss-h3` | `pov kiss` | not stated | not stated | Cxy Pov Kiss H3 | 780 | on Graydient, verified | [CivitAI](https://civitai.com/models/3074570?modelVersionId=3503383), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cxy-pov-kiss-h3.safetensors) |
 | `smart-glasses-pov-minimax-h3` | `povsint` | not stated | I2V and T2V | Smart Glasses POV - MiniMax H3 | 712 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040975?modelVersionId=3456452), [HF](https://huggingface.co/Octavian123/civit2/blob/main/smart-glasses-pov-minimax-h3.safetensors) |
 | `friend-s-pov-minimax-h3` | `celsint` | not stated | I2V and T2V | Friend's POV - MiniMax H3 | 419 | on Graydient, verified | [CivitAI](https://civitai.com/models/3040960?modelVersionId=3456437), [HF](https://huggingface.co/Octavian123/civit2/blob/main/friend-s-pov-minimax-h3.safetensors) |
+| `cum-pov-pov-climax-motion-concept-minimax-h3` | `cum POV motion` | not stated | not stated | Cum-POV · POV Climax Motion Concept (MiniMax H3) | 350 | on Graydient, verified | [CivitAI](https://civitai.com/models/3085428?modelVersionId=3519886), [HF](https://huggingface.co/Octavian123/civit3/blob/main/cum-pov-pov-climax-motion-concept-minimax-h3.safetensors) |
 | `minimax-h3-t2v-i2v-gpovxxx-h3` | `minimax h3 t2v i2v gpovxxx h3` | not stated | I2V and T2V | Minimax-H3-T2V_I2V-GPovxxx | 207 | on Graydient, verified | [CivitAI](https://civitai.com/models/2893972?modelVersionId=3272198), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-t2v-i2v-gpovxxx-h3.safetensors) |
 | `earth-from-iss-low-earth-orbit-planetary-v-h3` | — | not stated | not stated | Earth from ISS | 164 | on Graydient, verified | [CivitAI](https://civitai.com/models/3044877?modelVersionId=3461417), [HF](https://huggingface.co/Octavian123/civit2/blob/main/earth-from-iss-low-earth-orbit-planetary-v-h3.safetensors) |
 | `blowjob-ass-up-101-h3` | — | not stated | I2V and T2V | Blowjob ass up 101 h3 | 90 | on Graydient, verified | [CivitAI](https://civitai.com/models/3045872?modelVersionId=3462716), [HF](https://huggingface.co/Octavian123/civit3/blob/main/blowjob-ass-up-101-h3.safetensors) |
@@ -136,6 +138,45 @@ Source: [CivitAI](https://civitai.com/models/2912041?modelVersionId=3294020), [H
 Compatibility: mode: I2V; Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
 
 Source: [CivitAI](https://civitai.com/models/2969628?modelVersionId=3370581), [HF](https://huggingface.co/Octavian123/civit/blob/main/minimax-h3-orb360-cardspin-h3.safetensors)
+
+### `H3-Spooning_POV_FIX.safetensors`
+
+**H3Spoon - POV Spooning - Side View Sex**
+- base `MiniMax H3` · I2V and T2V · strength (stated): 0.9 · triggers: `POV spooning sex, POV of spooning from behind while lying down together` · on Graydient
+
+Example prompt (from the images API, page, or sidecar; never invented):
+
+
+```
+`**Perfected Master Templates – POV Spooning Sex (Side-Lying)** 
+All templates below incorporate the locked anatomy rules:
+
+- Both bodies stay fully on their sides, stacked parallel to the surface. 
+- Woman’s torso never twists or arches backward. 
+- Top leg only slightly bent forward (never high or lifted). 
+- Man’s body pressed against her back and the back of her thighs. 
+- Breasts described only as “the side of her breast partially visible under her hand/arm”. 
+- Head movement limited to a small turn over the shoulder while torso remains fully facing away. 
+- Pure first-person male observational language (never address the viewer as “you”). 
+- No generic quality adjectives, no negative prompts. 
+- Trigger line always first. 
+- Soundscape focused on wet contact, breathing, moans. Non-diegetic music = N/A.
+
+Two complete versions are supplied for every format: 
+1. Absolute Reality (real skin texture, natural light sheen only where bodies touch/press, no plastic look). 
+2. Style-Locked / Any-Style (anime, illustration, or any locked reference style).
+
+---
+
+### 1. Ref2VA Templates 
+(Reference picture = multi-angle character sheet as ` `)
+
+**Absolute Reality version**
+```
+
+Compatibility: mode: I2V and T2V; Graydient H3 workflows (family-level, not a per-LoRA install claim): omni-eros-new-h3 (I2V), extend-h3, extendturbo-h3 (turbo packs only on turbo)
+
+Source: [CivitAI](https://civitai.com/models/3086643?modelVersionId=3521729), [HF](https://huggingface.co/Octavian123/civit4/blob/main/h3spoon-pov-spooning-side-view-sex-h3.safetensors)
 
 ### `LoRA.safetensors`
 

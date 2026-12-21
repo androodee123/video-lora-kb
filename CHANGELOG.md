@@ -2,6 +2,22 @@
 
 Automatic entries from `scripts/update.py` (newest first). Catalog/SKILL updates are applied automatically; adding weights to Graydient stays a manual, Andrew-requested step.
 
+## 2026-12-21
+
+Counts: on Graydient 437 · to add 16 · candidates 4651. Moved candidate→available 5, added 3, became on Graydient 0, removed 0, new candidates 63.
+
+Candidates now on Graydient (moved to available):
+- `tentacles-pack-h3-3d-realistic-2d-fantasy-sex-concept-collection` (H3) — A digital, 3d CGI Video that features explicit scene involving female character and tentacles, the tentacles are being inserted into a female's vagina/ass, penetrates her vagina/ass, A digital 3d CGI Video that features explicit scene involving female character and tentacles, the tentacles are being inserted into a female's ass and vagina, one tentacle penetrates her ass, the second penetrates vagina., Scene depicts 2d anime video of woman engaged in a sexual act with tentacles — https://civitai.com/models/1466739?modelVersionId=3347053
+- `simply-sybian-bouncing-edition` (Wan) — riding a Sybian — https://civitai.com/models/1389914?modelVersionId=2728981
+- `simply-sybian-vibing-edition` (Wan) — riding a Sybian — https://civitai.com/models/1458674?modelVersionId=2736411
+- `simply-sybian-for-wan` (Wan) — See "prompting/usage" in the description! — https://civitai.com/models/1797677?modelVersionId=2034400
+- `ltx2-3-alien-tentacle-nsfw-v1-0` (LTX2) — trigger not stated — https://civitai.com/models/2557433?modelVersionId=2874065
+
+Newly added to the available set:
+- `h3spoon-pov-spooning-side-view-sex` (H3) — POV spooning sex, POV of spooning from behind while lying down together — https://civitai.com/models/3086643?modelVersionId=3521729
+- `cum-pov-pov-climax-motion-concept-minimax-h3` (H3) — cum POV motion — https://civitai.com/models/3085428?modelVersionId=3519886
+- `gay-frottage-minimax-h3` (H3) — fr0tge — https://civitai.com/models/3085677?modelVersionId=3520256
+
 ## 2026-12-19
 
 Counts: on Graydient 429 · to add 16 · candidates 4593. Moved candidate→available 26, added 0, became on Graydient 0, removed 0, new candidates 0.

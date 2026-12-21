@@ -1,6 +1,6 @@
 # Wan: NSFW acts and anatomy
 
-56 available Graydient LoRAs (55 already on Graydient, 1 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
+58 available Graydient LoRAs (57 already on Graydient, 1 still to add to Graydient). Everything in this table is part of the Graydient set: files already in `Octavian123/civit`, `Octavian123/civit2`, `Octavian123/civit3`, `Octavian123/civit4`, or `Octavian123/private` are listed first; RAID files that still need ingest are labelled *to add to Graydient* (or *to add to Graydient (no public source; needs local upload)* when there is no public URL) and must be ingested before they appear in the concept browser. There is no AIOps-only category. Nothing is auto-downloaded.
 
 Strength is recorded only when a page or sidecar states it. Otherwise `not stated`.
 
@@ -25,6 +25,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `wan22-i2v-futa-cowgirl-low-noise` | `wan22_futa_cowgirl_512`, `a transgender woman having anal sex in cowgirl position`, `she bounces up and down on the penis as it slides all the way in and out of her asshole. she is having anal sex riding on top.` | not stated | I2V and T2V | Wan 2.2 / 2.1 - Trans & Futanari Cowgirl - i2v - t2v | 13,260 | on Graydient, verified | [CivitAI](https://civitai.com/models/1375170?modelVersionId=2297958), [HF](https://huggingface.co/Octavian123/civit2/blob/main/wan22-i2v-futa-cowgirl-low-noise.safetensors) |
 | `wan-2-2-wan-2-1-trans-futanari-missionary-i2v` | `futa missionary`, `Trans woman laying down.`, `Thrusting all the way in and out of her asshole.`, `Her penis is erect. Anal penetration.` | 1.0 | I2V and T2V | Wan 2.2 / Wan 2.1 - Trans & Futanari Missionary - I2V | 8,616 | on Graydient, verified | [CivitAI](https://civitai.com/models/1598775?modelVersionId=1809196), [HF](https://huggingface.co/Octavian123/civit/blob/main/Wan 2.2 Wan 2.1 - Trans Futanari Missionary - I2V - v1.0 Wan 2.2 I2V 14B High - wan22_i2v_futa_missionary_high_noise.safetensors) |
 | `licking-breasts-wan` | `licking breasts`, `pusfix` | not stated | T2V | Pussy FIX | 8,270 | on Graydient, verified | [CivitAI](https://civitai.com/models/1953143?modelVersionId=2210535), [HF](https://huggingface.co/Octavian123/civit/blob/main/licking-breasts-wan.safetensors) |
+| `simply-sybian-bouncing-edition` | `riding a Sybian` | not stated | T2V | Simply Sybian - Bouncing Edition | 8,114 | on Graydient, verified | [CivitAI](https://civitai.com/models/1389914?modelVersionId=2728981), [HF](https://huggingface.co/Octavian123/civit4/blob/main/simply-sybian-bouncing-edition-huny-2.safetensors) |
 | `cowgirl-sex-position-wan` | `A woman is having sex with a man in a cowgirl position`, `she is straddling on top of him`, `A woman is having sex with a man in a cowgirl position, she is straddling on top of him, her body is moving up and down rapidly as his penis is penetrating her.` | not stated | I2V and T2V | Cowgirl Sex Position | 7,772 | on Graydient, verified | [CivitAI](https://civitai.com/models/2065218?modelVersionId=2336951), [HF](https://huggingface.co/Octavian123/civit/blob/main/cowgirl-sex-position-wan.safetensors) |
 | `extreme-pov-deep-throat-wan2-2-i2v-14b-2-starting-point-for-irrumatio` | `She happily brings her face close to the man's penis. She sniffs his penis. The man's hands forcefully grab her head. She is forced to perform irrumatio. She swallows his penis very deeply.` | not stated | I2V | Extreme POV Deep Throat (WAN2.2 I2V 14B) 2 Starting point for irrumatio | 7,586 | on Graydient, verified | [CivitAI](https://civitai.com/models/2474906?modelVersionId=2782577), [HF](https://huggingface.co/Octavian123/civit2/blob/main/extreme-pov-deep-throat-wan2-2-i2v-14b-2-s-wan.safetensors) |
 | `wan-2-2-wan-2-1-taker-pov-fellatio-i2v` | `taker POV fellatio`, `Moving towards and away from her pelvis.` | not stated | I2V and T2V | Wan 2.2 / Wan 2.1 - Taker POV Fellatio - I2V | 6,996 | on Graydient, verified | [CivitAI](https://civitai.com/models/1518243?modelVersionId=2591003), [HF](https://huggingface.co/Octavian123/civit/blob/main/Wan 2.2 Wan 2.1 - Taker POV Fellatio - I2V - v1.0 Wan 2.2 I2V 14B High - wan22_i2v_taker_pov_bj_high_noise.safetensors) |
@@ -37,6 +38,7 @@ Strength is recorded only when a page or sidecar states it. Otherwise `not state
 | `super-close-up-pussy-and-anus-wan2-2-i2v-14b-2-spread-pussy-and-anus` | `She forcefully pushes the viewer down. She straddles the viewer. She presses her crotch against the viewer. She presses her pussy in front of the viewer's eyes. Her clitoris is very large. She spreads her pussy wide open. She spreads her anus wide open. Her pussy and anus are shown in close-up.` | not stated | I2V | Super Close up pussy and anus (WAN2.2 I2V 14B) 2 spread pussy and anus. | 4,309 | on Graydient, verified | [CivitAI](https://civitai.com/models/2533538?modelVersionId=2847348), [HF](https://huggingface.co/Octavian123/civit2/blob/main/super-close-up-pussy-and-anus-wan2-2-i2v-1-wan-2.safetensors) |
 | `reverse-cowgirl-trans-wan` | `A beautiful transsexual woman with a penis is having anal sex with a man`, `A beautiful transsexual woman with a penis is having anal sex with a man, she is riding his penis while looking at the viewer` | not stated | T2V | Reverse Cowgirl Trans | 4,137 | on Graydient, verified | [CivitAI](https://civitai.com/models/1927612?modelVersionId=2181700), [HF](https://huggingface.co/Octavian123/civit/blob/main/reverse-cowgirl-trans-wan.safetensors) |
 | `summon-multiple-boys-and-penises-wan2-2-i2v-14b-before-gang-bang` | `She is looking at the camera. camera quickly move above her head. She looks up at the camera and smiles. Naked 5 boys surround her. She's smile surrounded by sea of ​​erect 5 large penises.` | not stated | I2V | Summon multiple boys and penises (WAN2.2 I2V 14B) Before Gang Bang | 4,078 | on Graydient, verified | [CivitAI](https://civitai.com/models/2431507?modelVersionId=2734116), [HF](https://huggingface.co/Octavian123/civit2/blob/main/summon-multiple-boys-and-penises-wan2-2-i2-wan.safetensors), [Graydient HF](https://huggingface.co/Octavian123/civit2/blob/main/summon-multiple-boys-and-penises-wan2-2-i2-v3947-wan.safetensors) |
+| `simply-sybian-vibing-edition` | `riding a Sybian` | not stated | T2V | Simply Sybian - Vibing Edition | 4,063 | on Graydient, verified | [CivitAI](https://civitai.com/models/1458674?modelVersionId=2736411), [HF](https://huggingface.co/Octavian123/civit4/blob/main/simply-sybian-vibing-edition-huny-2.safetensors) |
 | `ultra-super-close-up-pussy-and-anus-wan2-2-i2v-14b-pov-cunnilingus` | `Her legs spread, giving an extreme close-up of her pussy and anus. Her pussy and anus are spread wide open. Her pussy and anus are shown in very close-up detail. She is looking at viewers with lewd smile.` | not stated | I2V | Ultra Super Close up pussy and anus (WAN2.2 I2V 14B) POV Cunnilingus | 3,557 | on Graydient, verified | [CivitAI](https://civitai.com/models/2591072?modelVersionId=2910728), [HF](https://huggingface.co/Octavian123/civit2/blob/main/ultra-super-close-up-pussy-and-anus-wan2-2-wan-2.safetensors) |
 | `extreme-ejaculation-wan` | `A woman receives an extreme ejaculation load to her face. A tight low-angle close-up captures the ex`, `A woman receives an extreme ejaculation load to her face. A tight low-angle close-up captures the explosive high-velocity release from the massive veiny cock, thick ropes of hot cum erupting in powerful arcing streams that splatter heavily across her upturned face, viscous fluid compressing and sliding in weighty inertia-driven trails, eyes squeeze shut in overwhelmed intensity` | not stated | T2V | Extreme Ejaculation | 3,352 | on Graydient, verified | [CivitAI](https://civitai.com/models/2680222?modelVersionId=3009502), [HF](https://huggingface.co/Octavian123/civit/blob/main/extreme-ejaculation-wan.safetensors) |
 | `cum-on-figureexcessive-wan21` | `cum-on-figureexcessive-wan21`, `The penis repeatedly ejaculates into the figure doll, which is completely fixed and motionless. Her face and whole body are covered with a large amount of translucent white semen, and the semen drips slowly.` | not stated | I2V | フィギュアぶっかけ/cum on figure/excessive bukkake/wan2.2 I2V | 3,314 | on Graydient, verified | [CivitAI](https://civitai.com/models/2520511?modelVersionId=2832880), [HF](https://huggingface.co/Octavian123/civit/blob/main/cum-on-figureexcessive-wan21.safetensors) |
@@ -507,6 +509,28 @@ Compatibility: mode: I2V; Wan 2.2 14B; 2.1 cross-use is not guaranteed; Graydien
 
 Source: [CivitAI](https://civitai.com/models/2431507?modelVersionId=2734116), [HF](https://huggingface.co/Octavian123/civit2/blob/main/summon-multiple-boys-and-penises-wan2-2-i2-wan.safetensors), [Graydient HF](https://huggingface.co/Octavian123/civit2/blob/main/summon-multiple-boys-and-penises-wan2-2-i2-v3947-wan.safetensors)
 
+### `sybian-vibing-wan22-low-noise-e50-az420.safetensors`
+
+**Simply Sybian - Vibing Edition**
+- base `Wan Video 2.2 T2V-A14B` · T2V · strength: not stated · triggers: `riding a Sybian` · on Graydient
+
+Example prompt (from the images API, page, or sidecar; never invented):
+
+
+```
+`A beautiful {Russian|French|German|South Korean|Dutch|Swiss|American|Swedish|Austrian|Ukrainian|Portuguese} woman is riding a Sybian, {kneeling|} on the floor,
+
+she is {completely naked with glistening oiled skin|wearing a {white|gray|black|red|pink|purple|wood panel|brick|blue|green|yellow|teal|orance|purple|} {shirt|sports bra|blouse}}. {she is {furrowing her brow and gritting her teeth|screaming from pleasure|having an intense orgasm|smiling and biting her lip|surprised and shocked}, {front|slight side|dynamic}} {low angle|high angle|} view.
+
+She has long {light blonde|dirty blonde|blonde|brown|black|golden-blonde|strawberry-blonde|blonde} hair{ in {a high ponytail|pigtails|braids|a styled up-do|a bob cut| swept bangs}|} with {huge|large|medium-sized} breasts and a shaved vagina.
+
+She is in {a residential bathroom|a {white|gray|black|red|pink|purple|wood panel|brick|blue|green|yellow|teal|orance|purple|} room|a department store changing room with a black ottoman|a classroom|a doctor's office|an alien laboratory with white walls|in a night club|in a photo studio|a yoga studio with plants, wood floors and walls and incense smoke|in a ballet studio in front of a mirror wall|in her
+```
+
+Compatibility: mode: T2V; Wan 2.2: use the matching HIGH + LOW pair on the matching samplers; Wan 2.2 14B; 2.1 cross-use is not guaranteed; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
+
+Source: [CivitAI](https://civitai.com/models/1458674?modelVersionId=2736411), [HF](https://huggingface.co/Octavian123/civit4/blob/main/simply-sybian-vibing-edition-huny-2.safetensors)
+
 ### `UltraCloseupPussy_L_Wan2-2_i2v_A14B.safetensors`
 
 **Ultra Super Close up pussy and anus (WAN2.2 I2V 14B) POV Cunnilingus \| 主観クンニ視点**
@@ -753,13 +777,4 @@ The man begins to ear sex.`
 Compatibility: mode: I2V; Wan 2.2: use the matching HIGH + LOW pair on the matching samplers; Wan 2.2 14B; 2.1 cross-use is not guaranteed; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
 
 Source: [CivitAI](https://civitai.com/models/2550409?modelVersionId=2866173), [HF](https://huggingface.co/Octavian123/civit2/blob/main/ear-fuck-wan2-2-i2v-14b-ear-sex-wan-2.safetensors)
-
-### `WanFutaonFuta.safetensors`
-
-**Wan Futa on Futa - Penis Motion Modifier**
-- base `Wan Video 14B t2v` · T2V · strength: not stated · triggers: `WanFutaonFuta`, `futa on futa` · on Graydient
-
-Compatibility: mode: T2V; Wan 2.1 LoRA; do not assume it works on 2.2 high/low graphs; Graydient Wan workflows (family-level, not a per-LoRA install claim): animate-wan22, video-wan22
-
-Source: [CivitAI](https://civitai.com/models/1808772?modelVersionId=2046929), [HF](https://huggingface.co/Octavian123/civit2/blob/main/wanfutaonfuta.safetensors)
 

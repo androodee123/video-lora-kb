@@ -2,8 +2,8 @@
 
 Tables list **available** Graydient LoRAs only (already on Graydient, or still to add). A *Suggest ingest* block lists high-value candidates that are not yet available. Suggestions are not auto-downloaded.
 
-- [Motion](motion.md) — 16 accessible
-- [Camera](camera.md) — 15 accessible
+- [Motion](motion.md) — 17 accessible
+- [Camera](camera.md) — 17 accessible
 - [Audio / voice](audio.md) — 3 accessible
 - [Style](style.md) — 56 accessible
 - [Enhancement / quality / speed](enhancement.md) — 160 accessible
@@ -12,11 +12,11 @@ Tables list **available** Graydient LoRAs only (already on Graydient, or still t
 - [Transitions](transitions.md) — 2 accessible
 - [Lighting](lighting.md) — 1 accessible
 - [Physics / cloth / hair](physics.md) — 14 accessible
-- [NSFW acts and anatomy](nsfw-acts.md) — 122 accessible
+- [NSFW acts and anatomy](nsfw-acts.md) — 126 accessible
 - [Anime / 2D](anime.md) — 20 accessible
-- [Realism](realism.md) — 12 accessible
+- [Realism](realism.md) — 13 accessible
 - [Character consistency](character-consistency.md) — 0 accessible
 - [Object control](object-control.md) — 1 accessible
-- [Pose / control](pose.md) — 2 accessible
+- [Pose / control](pose.md) — 3 accessible
 - [Lipsync](lipsync.md) — 1 accessible
 - [unverified](unverified.md) — 46

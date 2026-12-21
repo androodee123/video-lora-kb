@@ -19,12 +19,20 @@ Names below use catalog slugs. Family tables: `families/*`. **To match a draft p
 ---
 
 <!-- AUTO-UPDATE:START -->
-## Live inventory (auto-updated by `scripts/update.py`, 2026-12-19)
+## Live inventory (auto-updated by `scripts/update.py`, 2026-12-21)
 
-On Graydient **429** · to add to Graydient **16** · available **445** · ingest candidates **4593** (H3 301, Wan 98, LTX 46 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
+On Graydient **437** · to add to Graydient **16** · available **453** · ingest candidates **4651** (H3 305, Wan 101, LTX 47 available). Ranked candidates: `data/candidates.jsonl`, queue: `data/graydient_ingest_queue.md`.
 
 **Recently became available on Graydient (newest first, max 20):**
 
+- 2026-12-21 `tentacles-pack-h3-3d-realistic-2d-fantasy-sex-concept-collection` (H3) — A digital, 3d CGI Video that features explicit scene involving female character and tentacles, the tentacles are being inserted into a female's vagina/ass, penetrates her vagina/ass, A digital 3d CGI Video that features explicit scene involving female character and tentacles, the tentacles are being inserted into a female's ass and vagina, one tentacle penetrates her ass, the second penetrates vagina., Scene depicts 2d anime video of woman engaged in a sexual act with tentacles — https://civitai.com/models/1466739?modelVersionId=3347053
+- 2026-12-21 `simply-sybian-bouncing-edition` (Wan) — riding a Sybian — https://civitai.com/models/1389914?modelVersionId=2728981
+- 2026-12-21 `simply-sybian-vibing-edition` (Wan) — riding a Sybian — https://civitai.com/models/1458674?modelVersionId=2736411
+- 2026-12-21 `simply-sybian-for-wan` (Wan) — See "prompting/usage" in the description! — https://civitai.com/models/1797677?modelVersionId=2034400
+- 2026-12-21 `ltx2-3-alien-tentacle-nsfw-v1-0` (LTX2) — trigger not stated — https://civitai.com/models/2557433?modelVersionId=2874065
+- 2026-12-21 `h3spoon-pov-spooning-side-view-sex` (H3) — POV spooning sex, POV of spooning from behind while lying down together — https://civitai.com/models/3086643?modelVersionId=3521729
+- 2026-12-21 `cum-pov-pov-climax-motion-concept-minimax-h3` (H3) — cum POV motion — https://civitai.com/models/3085428?modelVersionId=3519886
+- 2026-12-21 `gay-frottage-minimax-h3` (H3) — fr0tge — https://civitai.com/models/3085677?modelVersionId=3520256
 - 2026-12-19 `minimax-h3-wan2-2-i2v-a14b-futanari-transformation-futanarization-lora` (H3) — futanaei transformation, penis growth — https://civitai.com/models/1911812?modelVersionId=3212000
 - 2026-12-19 `aziib-pixel-style` (H3) — aziib pixel style — https://civitai.com/models/672328?modelVersionId=3403752
 - 2026-12-19 `hip-grinding-h3` (H3) — her hips grinding — https://civitai.com/models/3060078?modelVersionId=3482336
@@ -37,27 +45,19 @@ On Graydient **429** · to add to Graydient **16** · available **445** · inges
 - 2026-12-19 `puffyluv-minimax-h3-puffy-nipples` (H3) — puffyluv — https://civitai.com/models/3081931?modelVersionId=3514538
 - 2026-12-19 `footjob-insert-into-the-penis-urethra-v1-0` (H3) — trigger not stated — https://civitai.com/models/2936001?modelVersionId=3323407
 - 2026-12-19 `st-real-beautiful-minimax-h3-base-epoch-15` (H3) — trigger not stated — https://civitai.com/models/3072630?modelVersionId=3500458
-- 2026-12-19 `lineless-chibi-pastel-style` (H3) — lineless chibi pastel style — https://civitai.com/models/3063655?modelVersionId=3500168
-- 2026-12-19 `e621-r34-general-nsfw-minimax-h3` (H3) — trigger not stated — https://civitai.com/models/3064795?modelVersionId=3489209
-- 2026-12-19 `licking-sucking-balls-h3-101` (H3) — Ba11s — https://civitai.com/models/3062984?modelVersionId=3486779
-- 2026-12-19 `minimax-h3-t2v-i2v-urethralrodplay` (H3) — Urodplay — https://civitai.com/models/2939382?modelVersionId=3327686
-- 2026-12-19 `female-masturbation-helper-101-h3` (H3) — trigger not stated — https://civitai.com/models/3070193?modelVersionId=3496817
-- 2026-12-19 `blowjob-ass-up-101-h3` (H3) — trigger not stated — https://civitai.com/models/3045872?modelVersionId=3462716
-- 2026-12-19 `passint-camera-tour-minimax-h3` (H3) — passint — https://civitai.com/models/3059460?modelVersionId=3481415
-- 2026-12-19 `opsint-anime-opening-multi-shot-cuts-minimax-h3` (H3) — opsint — https://civitai.com/models/3076170?modelVersionId=3505794
 
 **Newest ingest candidates found by the weekly update (proposals only, nothing auto-downloads; max 10):**
 
-- 2026-12-14 `aqua-konosuba-god-s-blessing-on-this-wonderful-world-aiconviction` (LTX2) — Aqua from Konosuba, long hair, blue eyes, hair ornament, very long hair, aqua-blue hair, hair rings, single hair ring, hair bobbles, medium breast,, Aqua from Konosuba, long hair, blue eyes, hair ornament, very long hair, aqua-blue hair, hair rings, single hair ring, hair bobbles, medium breast, skirt, shirt, thighhighs, bare shoulders, detached sleeves, white thighhighs, blue skirt, blue shirt, green bow, — https://civitai.com/models/1567085?modelVersionId=3509097
-- 2026-12-14 `cxy-kiss-h3` (H3) — trigger not stated — https://civitai.com/models/3081769?modelVersionId=3514273
-- 2026-12-14 `ratatatat74-artstyle-aiconviction` (LTX2) — Ratatatat74 Artstyle — https://civitai.com/models/2080614?modelVersionId=3513971
-- 2026-12-14 `natural-facial-motion` (H3) — trigger not stated — https://civitai.com/models/3076053?modelVersionId=3505618
-- 2026-12-14 `spread-butterfly-pussy-h3` (H3) — trigger not stated — https://civitai.com/models/3077281?modelVersionId=3507372
-- 2026-12-14 `against-glass-moss-minimax` (H3) — againtgl4ss — https://civitai.com/models/3079625?modelVersionId=3516146
-- 2026-12-14 `afrobull-artstyle` (LTX2) — Afrobull Artstyle — https://civitai.com/models/2256306?modelVersionId=3509121
-- 2026-12-14 `big-boobs-for-minimax-h3` (H3) — b00bsH3 — https://civitai.com/models/3077896?modelVersionId=3508284
-- 2026-12-14 `bbc-snowbunny-minimax-h3` (H3) — trigger not stated — https://civitai.com/models/3076698?modelVersionId=3506536
-- 2026-12-14 `puffyluv-minimax-h3-puffy-nipples` (H3) — puffyluv — https://civitai.com/models/3081931?modelVersionId=3514538
+- 2026-12-21 `better-blowjob-audio-minimax-h3` (H3) — overall_soundscape: bj-sound, she makes loud wet slurping sounds gives a sloppy blowjob, overall_soundscape: bj-sound, the woman's quiet sucking sounds and moans as she gives a blowjob — https://civitai.com/models/3087830?modelVersionId=3523520
+- 2026-12-21 `h3-foot-worship` (H3) — Foot worship. — https://civitai.com/models/3087567?modelVersionId=3523112
+- 2026-12-21 `pussyjob-minimax-h3-i2v-lora-renderoverse-edition` (H3) — pussyjob_renderoverse — https://civitai.com/models/3083955?modelVersionId=3517609
+- 2026-12-21 `vintage-graphic-novel-style-warm-ink-crosshatch` (H3) — brlg_vnt — https://civitai.com/models/3080475?modelVersionId=3525014
+- 2026-12-21 `rosalina-the-super-mario-galaxy-movie-krea2-anima-wan2-2` (Wan) — trigger not stated — https://civitai.com/models/2659725?modelVersionId=2986569
+- 2026-12-21 `pov-lowering-pant-minimax-h3` (H3) — grab the waistband to lower the pant, revealing his big erect cock — https://civitai.com/models/3087559?modelVersionId=3523096
+- 2026-12-21 `luxts-turbo-minimax-h3-lora` (H3) — LuxTS — https://civitai.com/models/3087611?modelVersionId=3523181
+- 2026-12-21 `all-facefuck-fun-minimax` (H3) — trigger not stated — https://civitai.com/models/3087712?modelVersionId=3523335
+- 2026-12-21 `minimax-h3-gagged-and-getting-gagged` (H3) — trigger not stated — https://civitai.com/models/3084365?modelVersionId=3518238
+- 2026-12-21 `anime-facefuck-motion` (H3) — trigger not stated — https://civitai.com/models/3086775?modelVersionId=3521922
 
 Recipes below are curated; newly available LoRAs appear in the family pages (`families/`) and here until a recipe is updated.
 <!-- AUTO-UPDATE:END -->
